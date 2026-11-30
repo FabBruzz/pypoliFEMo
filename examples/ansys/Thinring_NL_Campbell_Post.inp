@@ -1,0 +1,43 @@
+! Postprocess an already-completed Campbell RSTP result.
+! Targets the prior run whose jobname was truncated to 32 characters by ANSYS.
+/CLEAR,NOSTART
+/FILNAME,Thinring_NL_Post
+/CWD,C:\Users\CRBF\Desktop\pyfemo\pythonport\examples\ansys\
+/INPUT,Thinring,cdb
+
+/PREP7
+CMSEL,S,HM_3d,ELEM
+CM,ring_solid,ELEM
+ALLSEL,ALL
+FINISH
+
+! PRCAMP requires the rotating-component metadata in the live database;
+! that metadata is created by CMOMEGA, not stored in the CDB.
+/SOLU
+CMOMEGA,ring_solid,1.0,,,0,0,0,0,0,1
+FINISH
+
+/POST1
+FILE,Thinring_Prestress_Coriolis_1000,rstp
+/OUTPUT,Thinring_Prestress_Coriolis_1000_prcamp,txt
+PRCAMP,ON,1,RPM,,ring_solid,,YES
+/OUTPUT
+*GET,ncamp_modes,CAMP,0,NBMO
+*GET,ncamp_steps,CAMP,0,NBST
+
+rpm_step = 200.0
+rpm2rads = 2*ACOS(-1)/60
+*CFOPEN,Thinring_Prestress_Coriolis_1000_frequencies,csv
+*VWRITE
+('spin_rpm,spin_rad_s,mode,freq_hz')
+*DO,ispin,1,ncamp_steps
+    rpm = (ispin-1)*rpm_step
+    spin = rpm*rpm2rads
+    *DO,imode,1,ncamp_modes
+        *GET,freq_hz,CAMP,imode,FREQ,ispin
+        *VWRITE,rpm,spin,imode,freq_hz
+        (F12.3,',',ES22.14,',',F6.0,',',ES22.14)
+    *ENDDO
+*ENDDO
+*CFCLOS
+FINISH

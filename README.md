@@ -1,205 +1,222 @@
 # pypoliFEMo
 
-**pypoliFEMo** is an open-source Python package for the generation of high-accuracy finite element matrices for **3D solid rotordynamics**.
+**pypoliFEMo** is an open, sparse finite element matrix assembler for 3D solid
+structural models.
 
-The project is designed for researchers, developers, and engineers who need transparent access to structural and rotordynamic finite element formulations, with a strong emphasis on reproducibility, verification, and numerical accuracy.
+It is a Python research code developed at Politecnico di Torino to
+make solid-element matrix generation inspectable, reproducible, and easy to
+compare against industrial finite element solvers. The goal is simple: assemble
+the matrices that matter, keep the numerical path visible, and make validation a
+first-class part of the project.
 
-pypoliFEMo focuses on the generation of finite element matrices for axially symmetric solid models starting from a two-dimensional cross-sectional mesh. By revolving the 2D section, the software can reproduce full 3D solid finite element meshes suitable for advanced rotordynamic analyses.
+This repository starts from a focused, tested core for structural dynamics and
+validation workflows. It is intended for researchers, students, and engineers who
+need direct access to stiffness, mass, gyroscopic, and reference-comparison data
+without treating the finite element model as a black box.
 
----
+## Why pypoliFEMo?
 
-## Key Features
+Most finite element tools are excellent at producing results. Fewer make it easy
+to inspect the exact matrices behind those results.
 
-- Generation of **3D solid finite element matrices** for rotordynamics
-- Support for **first- and second-order finite elements**
-- Hexahedral and pentahedral/wedge element formulations
-- Structural matrices **high accuracy**
-- Rotordynamic matrices based on formulations consistent with **solid rotordynamics**
-- Computation of:
-  - Mass matrices
-  - Stiffness matrices
-  - Gyroscopic matrices
-  - Coriolis matrices
-  - Spin-softening matrices
-  - Stress-stiffening matrices
-- Reconstruction of axially symmetric 3D finite element meshes from a 2D cross-sectional mesh
-- Extensive matrix-level test suite for verification and regression testing
-- Transparent implementation intended for scientific inspection and further development
-- MIT licensed
+pypoliFEMo is built around that inspection layer:
 
----
+- sparse global stiffness and mass assembly for 3D solid meshes;
+- first- and second-order solid element support;
+- direct access to consistent mass and lumped mass matrices;
+- optional rotordynamic matrix assembly for supported element paths;
+- Nastran BDF input support for solid validation decks;
+- Nastran PCH/DMIG reference-matrix reading for solver-to-solver comparison;
+- deterministic matrix ordering and explicit degree-of-freedom maps;
+- validation tests designed around sparsity, symmetry, and numerical agreement.
 
-## Motivation
+The project does not try to hide the formulation behind a large framework. The
+assembly steps are ordinary Python modules using NumPy and SciPy, so the path
+from mesh data to sparse matrices can be read, tested, and challenged.
 
-Solid finite element rotordynamics is often implemented inside commercial solvers, where the underlying formulations are difficult to inspect, reproduce, or extend. This can be limiting for researchers who need to verify numerical methods, compare formulations, or develop new modelling strategies.
+## Publication Scope
 
-pypoliFEMo was created with two main goals:
+Primary contribution: **inspectable, sparse generation of structural matrices
+for supported 3D solid elements**. Solver routines are validation and
+demonstration tools, not the project's primary contribution.
 
-1. **Accuracy**  
-   The structural element formulations are designed to closely reproduce reference finite element matrix results from established commercial software. The rotordynamic contributions are formulated with high-fidelity terms commonly used in advanced solid rotordynamic modelling, including gyroscopic, Coriolis, spin-softening, and stress-stiffening effects.
+| Area | Status | Publication claim |
+| --- | --- | --- |
+| Hexa8 stiffness, consistent mass, lumped mass | validated | Supported matrix-assembly path. |
+| Penta6 stiffness, consistent mass, lumped mass | experimental | Some reference cases pass; distorted and mixed cases remain outside validated claims. |
+| Hexa20 stiffness and mass | experimental | Available for comparison; excluded from validated claims pending residual review. |
+| Penta15 stiffness and mass | experimental | Available for comparison; excluded from validated claims pending residual review. |
+| First-order gyroscopic and Coriolis matrices | experimental | Validation/demo path; formulation-specific references required. |
+| Second-order rotordynamics and spin-softening | experimental | Not a validated publication claim. |
+| Stress recovery, shells, connections, Gmsh import | unsupported for publication claims | Development utilities; no publication validation claim. |
+| Linear, modal, buckling, harmonic, and Campbell solvers | demonstration only | Used to expose consequences of assembled matrices. |
 
-2. **Transparency**  
-   The implementation is intended to be readable, inspectable, and scientifically documented. The project aims to make the matrix-generation process clear enough for researchers to validate, modify, and extend the formulations.
+This scope is frozen for the publication release. New solver features, new
+element families, and broader I/O support are deferred until after that release.
+See [publication scope](docs/publication-scope.md) for matrix definitions and
+claim boundaries, [API reference](docs/api-reference.md) for supported imports,
+and [architecture](docs/architecture.md) for data flow and DOF ordering.
 
----
+## Accuracy and Validation
 
-## Scientific Scope
+pypoliFEMo is developed against reference decks and reference matrices rather
+than only against visual or qualitative checks.
 
-pypoliFEMo is intended for finite element matrix generation rather than as a complete black-box rotor solver. Its main purpose is to provide reliable, verifiable building blocks for research in 3D solid rotordynamics.
+The validation workflow compares assembled matrices against committed solver
+references using:
 
-Typical use cases include:
+- matrix dimensions and degree-of-freedom ordering;
+- sparse nonzero patterns;
+- symmetry checks;
+- stiffness and mass numerical residuals;
+- element-family-specific regression cases;
+- rotordynamic ring tests for supported gyroscopic paths.
 
-- Development of solid-element rotordynamic models
-- Verification of finite element formulations
-- Comparison against commercial solvers
-- Matrix-level benchmarking
-- Research on gyroscopic and stress-stiffening effects
-- Generation of reduced-order rotor models
-- Educational use in advanced finite element and rotordynamics courses
+This makes the project useful not only as an assembler, but also as a transparent
+test bed for understanding where finite element implementations agree, where
+they differ, and why.
 
----
+## Install
 
-## Supported Element Families
+From this folder:
 
-pypoliFEMo supports solid finite elements commonly required for the discretization of axisymmetric rotor geometries:
+```powershell
+python -m pip install .             # minimal matrix assembly
+python -m pip install -e ".[io]"    # optional Gmsh I/O
+python -m pip install -e ".[viz]"   # optional visualization
+python -m pip install -e ".[dev]"   # tests and development tools
+```
 
-| Element family | Geometry | Order |
-|---|---:|---:|
-| Hexahedral elements | 3D brick elements | First and second order |
-| Pentahedral elements | 3D wedge elements | First and second order |
+Python 3.10 or later is required. Verify installation with
+`python -c "import pypolifemo; print(pypolifemo.__version__)"`.
 
-These elements make it possible to reproduce complex axially symmetric geometries from a two-dimensional cross-sectional mesh.
+## Reproduce public structural benchmarks
 
----
+From a clean checkout, install development dependencies, run tests, then
+regenerate evidence from committed Nastran BDF/PCH references:
 
-## Rotordynamic Matrix Contributions
+```powershell
+python -m pip install -e ".[dev]"
+python -m pytest -q
+python scripts\regenerate_public_benchmarks.py `
+    --test-library ..\TestLibrary `
+    --output-dir artifacts\public-structural-benchmarks
+```
 
-In addition to conventional structural mass and stiffness matrices, pypoliFEMo includes matrix terms required for high-accuracy solid rotordynamic analyses:
+Output contains JSON and Markdown for six public benchmarks, plus all 23
+committed structural cases. Experimental rows remain separate from the
+validated Hexa8 claim.
 
-| Matrix contribution | Description |
-|---|---|
-| Mass matrix | Inertial contribution of the solid mesh |
-| Stiffness matrix | Linear elastic structural stiffness |
-| Gyroscopic matrix | Speed-dependent gyroscopic coupling |
-| Coriolis matrix | Rotating-frame velocity-dependent contribution |
-| Spin-softening matrix | Centrifugal softening effect due to rotation |
-| Stress-stiffening matrix | Geometric stiffness contribution from rotational stress state |
+Minimal assembly example:
 
-The rotordynamic formulations are intended to reproduce high-fidelity solid rotordynamic behaviour and are implemented with a focus on traceability and verification.
+```python
+import numpy as np
 
----
+from pypolifemo import assemble
 
-## Axisymmetric Mesh Generation
+nodes = np.array(
+    [
+        [1, 0.0, 0.0, 0.0],
+        [2, 1.0, 0.0, 0.0],
+        [3, 1.0, 1.0, 0.0],
+        [4, 0.0, 1.0, 0.0],
+        [5, 0.0, 0.0, 1.0],
+        [6, 1.0, 0.0, 1.0],
+        [7, 1.0, 1.0, 1.0],
+        [8, 0.0, 1.0, 1.0],
+    ]
+)
 
-A central feature of pypoliFEMo is the ability to generate 3D solid finite element models from a two-dimensional cross-sectional mesh.
+elements = np.array([[1, 1, 2, 3, 4, 5, 6, 7, 8]])
 
-This allows an axisymmetric rotor geometry to be represented efficiently while still producing full 3D solid finite element matrices. The workflow is particularly suitable for shafts, disks, rings, hubs, and other rotationally symmetric components.
+result = assemble(
+    nodes,
+    elements,
+    E=np.array([210e9]),
+    nu=np.array([0.3]),
+    rho=np.array([7800.0]),
+)
 
-Conceptually:
+print(result.K.shape)
+print(result.M.shape)
+print(result.volume)
+```
 
+Expected values: `K.shape == M.shape == (24, 24)` and `volume == 1.0`.
 
-2D cross-section mesh  →  circumferential extrusion/revolution  →  3D solid FE mesh
+Recover strain and stress from a global displacement vector in the same
+node-major XYZ ordering used by the assembled matrices:
 
-This approach enables detailed solid modelling while keeping the mesh-generation process structured and reproducible.
+```python
+displacement = np.zeros(result.K.shape[0])
+recovery = result.recover_strains_stresses(displacement)
 
-## Verification and Testing
+print(recovery.nodal_strains)
+print(recovery.nodal_stresses)
+```
 
-Accuracy is a primary design objective of pypoliFEMo.
+`nodal_strains` and `nodal_stresses` are arithmetic averages of incident
+element-node values. The result also retains Gauss-point and per-element nodal
+arrays; unused positions are `NaN` for mixed element families.
 
-The repository is intended to include a broad test suite comparing matrix outputs directly against reference results. These tests are designed to support further development of both the structural and rotordynamic formulations.
+The public project name is **pypoliFEMo**. The Python import namespace is
+`pypolifemo`.
 
-The test philosophy is based on matrix-level verification:
+Gmsh `.msh` import for supported solid elements is available as an optional
+dependency. See [the Gmsh import guide](docs/gmsh-import.md) and the small
+runnable meshes in `examples/gmsh/`.
 
-- Direct comparison of mass and stiffness matrices
-- Verification of element-level and assembled matrices
-- Regression tests for future formulation changes
-- Structural benchmark comparisons
-- Rotordynamic matrix comparisons
-- Tests for first- and second-order hexahedral and wedge elements
+## User documentation
 
-This allows contributors to improve the code while preserving numerical consistency.
+Start with the [user guide](docs/user-guide.md) for units, coordinates, DOF
+ordering, material indexing, connectivity, installation choices, a minimal
+example, and structural-benchmark regeneration. Experimental Jeffcott and
+thin-ring workflows are documented as [reproducibility tutorials]
+(docs/rotordynamic-tutorials.md). Fixture ownership and commercial-solver
+redistribution checks are tracked in [fixture provenance]
+(docs/fixture-provenance.md).
 
-## Installation
+## Design Principles
 
-Once published, pypoliFEMo will be installable from source using:
+**Transparent by default.** Important assembly products are returned directly:
+global matrices, lumped mass, element maps, sorted nodes, converted element
+tables, distortion indicators, and optional gyroscopic matrices.
 
-## Documentation
+**Sparse from the start.** Global matrices are assembled into SciPy sparse
+arrays, matching the scale and structure expected in structural dynamics and
+model reduction workflows.
 
-Extensive documentation is planned, including:
+**Validation before expansion.** New element behavior is added only when it can
+be tested against reliable references or carefully documented regression cases.
 
-- Mathematical formulation of each element type
-- Shape functions and numerical integration schemes
-- Structural matrix derivations
-- Rotordynamic matrix derivations
-- Axisymmetric mesh generation workflow
-- Verification cases
-- Comparison methodology against reference solvers
-- Developer notes for extending the element library
+**Research-friendly, not opaque.** The code is intentionally compact and
+module-oriented. It should be possible to open the implementation and understand
+which assumptions are being made.
 
-The documentation is intended to make the package useful not only as a software tool, but also as a scientific reference for solid finite element rotordynamics.
+## Project Status
 
-## Project Goals
+pypoliFEMo is an early public release. The foundation is in place, the core
+matrix paths are tested, and the validation workflow is part of the repository.
 
-pypoliFEMo is guided by the following principles:
+Near-term work focuses on:
 
-- Numerical results should be suitable for rigorous comparison against established finite element solvers.
-- Matrix-level transparency
-- The user should be able to inspect how each matrix contribution is generated.
-- Research reproducibility
-- Formulations, tests, and examples should be clear enough to reproduce published or benchmark results.
-- Extensibility
-- The code should support future additions such as new element types, integration strategies, material models, or reduction methods.
-- Open scientific development
-- The project welcomes contributions that improve correctness, documentation, verification, and usability.
+- expanding documented benchmark coverage;
+- improving stress-recovery validation;
+- publishing exact, formulation-specific validation residuals;
+- adding examples for modal, rotordynamic, and solver-comparison workflows.
 
-## Roadmap
+## Acknowledgement
 
-Planned and ongoing development areas include:
+pypoliFEMo builds on the MATLAB `poliFEMo` implementation and its validation
+history. The Python port keeps that numerical lineage while making the tool
+easier to test, share, and extend in open scientific Python workflows.
 
-- Complete documentation of all element formulations
-- Extended benchmark suite against reference commercial solvers
-- Additional examples for common rotor geometries
-- Modal and reduced-order modelling utilities
-- Improved mesh import/export tools
-- Expanded support for post-processing and matrix inspection
-- Continuous integration for automated matrix regression tests
+## Development and support
 
-## Contributing
-
-Contributions are welcome, especially in the following areas:
-
-- Verification against trusted benchmark solutions
-- Documentation of finite element formulations
-- Test cases for additional geometries and element types
-- Code review of structural and rotordynamic matrix implementations
-- Numerical integration improvements
-- Mesh-generation utilities
-- Examples and tutorials
-
-Because the project is intended for scientific use, contributions should preferably include tests or references that demonstrate numerical correctness.
-
-## Citation
-
-If you use pypoliFEMo in academic work, please cite the repository and any associated publications.
-
-A formal citation entry will be provided once the first release or related publication is available.
-
-Example placeholder:
-
-@software{pypoliFEMo,
-  title  = {pypoliFEMo: Open-source finite element matrix generation for 3D solid rotordynamics},
-  author = {pypoliFEMo contributors},
-  year   = {2026},
-  url    = {https://github.com/<your-username>/pypoliFEMo},
-  license = {MIT}
-}
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and release checks, and
+[SUPPORT.md](SUPPORT.md) for reproducible issue reports. See the
+[benchmark-data policy](docs/benchmark-data-policy.md) before adding fixtures.
 
 ## License
 
-pypoliFEMo is released under the MIT License.
-
-See the LICENSE file for details.
-
-## Disclaimer
-
-pypoliFEMo is research software. Although accuracy and verification are central goals of the project, users are responsible for validating results for their specific applications, especially in safety-critical engineering analyses.
+MIT

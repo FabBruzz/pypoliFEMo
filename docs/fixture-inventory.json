@@ -1,0 +1,4031 @@
+{
+  "schema_version": 1,
+  "fixtures": [
+    {
+      "path": ".matplotlib-cache/fontlist-v3.11.0.json",
+      "fixture_set": "other",
+      "bytes": 283361,
+      "sha256": "6b9eb111b84be52bf94311a175381b3c969cf95fd656069115c29e719dab8aa0"
+    },
+    {
+      "path": "examples/analysis/.matplotlib-cache/fontlist-v3.11.0.json",
+      "fixture_set": "other",
+      "bytes": 283361,
+      "sha256": "517e00a7b5a100aa589730aa841d1ee4fb237832f6123d5ce5753f4707dc3575"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/campbell.pvd",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 681,
+      "sha256": "66f3ce9e81c4e3e5fb44a9ed17cc60bf6594949df7be2aecd9e4a388cc7036ee"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/campbell_campbell_mode_001_001.vtu",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 9237,
+      "sha256": "bc2135945f7a54bb500428adc71dd5cec7d9b0a5d4cac730af12adc3678d3435"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/campbell_campbell_mode_001_002.vtu",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 9277,
+      "sha256": "23825c165e3f40420a5c7b9ca9dd3551119def78ce6a1bb178fa72dd00e617d6"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/campbell_campbell_mode_001_003.vtu",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 9247,
+      "sha256": "01df88039e708fda7d3defa4f96a2938384a2b88f3aa2718a988b9a51a16960d"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/campbell_campbell_mode_001_004.vtu",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 9173,
+      "sha256": "2993ca2dbc1c421635af74156aeb381f5e95e38b14e49646b8e7ae42b07a6386"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/campbell_campbell_mode_001_005.vtu",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 9182,
+      "sha256": "b2a0b08a9513cb46de7c9a8505c93da4359bbaf0e82edb5de1c9bf20f754baaf"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/campbell_campbell_mode_001_006.vtu",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 9145,
+      "sha256": "29f5c6dd757364288a0dedaeff6c29ae3c4063d4f680aec235115dfc4aee667e"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/campbell_diagram.png",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 25060,
+      "sha256": "fdcc26f995781aee02b0ab5b05660e183034ea713c6da87af342bc62243f38da"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/campbell_mode_1.png",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 83858,
+      "sha256": "c2e580fa2c5bdae9fad1d7ef50ebb37b3ec8772c18966a0fdd02455d97808019"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/modal.pvd",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 317,
+      "sha256": "5af5a4f2780b38c3d1dc147e75a752a64a33d7b0bffd9ec431cccd2b34d4b1a7"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/modal_mode_001.vtu",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 5286,
+      "sha256": "0f9627bb66da8a1a59f2b3fef6b0530c326d77426113c275dd092c7dc57f4903"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/modal_mode_002.vtu",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 5277,
+      "sha256": "be604ed093fa0f4baf1d41e9da5694fdf1446784d42621f2632f2363648ad863"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/modal_spectrum.png",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 17239,
+      "sha256": "ead8d150defee071e806e6b7178508dd3256ac82c9972a29d1b2caa912c60997"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/mode_1.png",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 84941,
+      "sha256": "a13b2c841fed734f65d1ec862d8b954c1c5712acf8b86520d456be6b7118cb13"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/mplcache/fontlist-v3.11.0.json",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 283361,
+      "sha256": "d38c0c98671d76b0e29386a97041efdc22a85dd050b39d61c6bf076c8b0fd8da"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/static.pvd",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 209,
+      "sha256": "0a8b86e41706834578f70c45f2e97f869cefaac3a679116fd0a6632617681a08"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/static_static.vtu",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 5628,
+      "sha256": "d9cfa8ea582b905afa5d9b937ecc1a0ec0fbf1363be7e98803989098f181c43f"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/static_stress.html",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 1045438,
+      "sha256": "a567db5a046561df29bae1507f1ff95f490b4d7fa82cd652f0698db8d86739fc"
+    },
+    {
+      "path": "examples/analysis/generated_visuals/static_stress.png",
+      "fixture_set": "generated-analysis-visuals",
+      "bytes": 82836,
+      "sha256": "7f943ebbcde2ab1048a4140aeec73da0e67be5d2fe4f21e46dfc83aaca26dcba"
+    },
+    {
+      "path": "examples/analysis/results/_renderer_probe_connections.png",
+      "fixture_set": "other",
+      "bytes": 336956,
+      "sha256": "6abf5a6c2cb32cfdb24228f7821e74d6817a987158edb31179e7df754031b0bb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/modal.json",
+      "fixture_set": "other",
+      "bytes": 266,
+      "sha256": "7fc27bf7cb25ecefef5e8c4f918667d91c0c51c96b56bc052e8edb33d7bf60b7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/modal.npz",
+      "fixture_set": "other",
+      "bytes": 16031351,
+      "sha256": "f6e75c187b526f1478c2fecd285744408b261762f87f30c004d583091d2d7b0a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/modal_mode_01.html",
+      "fixture_set": "other",
+      "bytes": 1439558,
+      "sha256": "8321e0941f676cdfe2e83d6522d6ab31c72faacd3068f87becfb900ac0cb3274"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/modal_mode_01.png",
+      "fixture_set": "other",
+      "bytes": 58848,
+      "sha256": "f42aa6838f99968a43b652435339d6b41f34d372cdfcf84e90542777fd514c17"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/modal_mode_01.vtu",
+      "fixture_set": "other",
+      "bytes": 1221656,
+      "sha256": "f046ad7279f87890c7477a7d870856c6fdabb0c7fb7b15d7f0e82a2163fb113e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/modal_mode_04.html",
+      "fixture_set": "other",
+      "bytes": 1447134,
+      "sha256": "614ec042b038b49bd5757950d0f9e50491c4dadbbd9e1a09bb7d666eb37efff6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/modal_mode_04.png",
+      "fixture_set": "other",
+      "bytes": 54462,
+      "sha256": "f604095ce85c173aa344af9583e80a4cdd395262a78fba68edc6692aa32f06cd"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/modal_mode_04.vtu",
+      "fixture_set": "other",
+      "bytes": 1233796,
+      "sha256": "ce3956de9f4de1ff13b33dcfca32e82be4b39505136643e57170b803a1138810"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/modal_spectrum.png",
+      "fixture_set": "other",
+      "bytes": 28769,
+      "sha256": "0e7ec228c64554479d66ed7322e017c429c3cc85d824fda03b67cba5faa3c2a4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/prestressed_modal.json",
+      "fixture_set": "other",
+      "bytes": 278,
+      "sha256": "6efa9ca8422c8d4110a9463f8cfdd4a63410e1dde919567d5bbe1451be9d970e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/prestressed_modal.npz",
+      "fixture_set": "other",
+      "bytes": 16082818,
+      "sha256": "fce2b8b056746aabe04b7b5b1645e86260d94ff08fa02ddc74a61ae63922445d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/prestressed_modal_spectrum.png",
+      "fixture_set": "other",
+      "bytes": 28890,
+      "sha256": "7687a13f0ba4812a93687f217755a361c99493ad8829bdf257036a13571a4643"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/prestressed_mode_01.html",
+      "fixture_set": "other",
+      "bytes": 1443262,
+      "sha256": "701d834e021bde9f3fb599c921b720cff86fa44457f95f8438595847dca9281e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/prestressed_mode_01.png",
+      "fixture_set": "other",
+      "bytes": 65511,
+      "sha256": "000b2e62cd8a6e7767990ce033eae5aca11d1bb6efc619f6215bb48ac9060edc"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/prestressed_mode_01.vtu",
+      "fixture_set": "other",
+      "bytes": 1224872,
+      "sha256": "ed6b33883de1bea97c9083234f61e91cf74f22f9e7982d75fd28d3f5aabbf776"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/static_centrifugal.html",
+      "fixture_set": "other",
+      "bytes": 1488386,
+      "sha256": "bfb68c7b06e5b0419c504fe81cab20d4da550099a4ed6d4f2340f79f1781a89d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/static_centrifugal.json",
+      "fixture_set": "other",
+      "bytes": 136,
+      "sha256": "455859630c732972d793f7337503c633b45f666e9a43b86133118bb37e10d015"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/static_centrifugal.npz",
+      "fixture_set": "other",
+      "bytes": 1163580,
+      "sha256": "497e63f390081120e42b24d67522d91ce5f20a9b4394ab918c51abe9d799018e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/static_centrifugal.png",
+      "fixture_set": "other",
+      "bytes": 74143,
+      "sha256": "1d1eb67910bce6c3be097d8d04592d6ee88e046dd434f5f96204061f5cf9064f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2/static_centrifugal.vtu",
+      "fixture_set": "other",
+      "bytes": 1285014,
+      "sha256": "2973417a4a098ca633e7e546816a40cc52e610b07c342a728d691757bde2a66c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/campbell.json",
+      "fixture_set": "other",
+      "bytes": 306,
+      "sha256": "20162667311754e4b82272f1fa88c938b3a4f3557c80bd058616cc1dc73c4970"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/campbell.npz",
+      "fixture_set": "other",
+      "bytes": 84669,
+      "sha256": "8a0414ac0f45813e99c9f2ce31a061335d671acf403d64295ad86d7c82515da2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/campbell_rpm.csv",
+      "fixture_set": "other",
+      "bytes": 11271,
+      "sha256": "3fb6be7b7f67edb081d2a392c07d5e78f51581cd8a751dc7a36099ec6b52c55d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/critical_speeds.csv",
+      "fixture_set": "other",
+      "bytes": 2162,
+      "sha256": "4b2d4f10722201314f3d3fd1b44d43929e324d83c6ea20478dc89367c826dda1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/campbell_diagram_0_2000hz.png",
+      "fixture_set": "other",
+      "bytes": 152556,
+      "sha256": "7be16cf7cb60d5f76c919e9f8971bdc4228dd461c6d7fbf19eeca0437c24cd06"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/fem_mesh_rbe2.png",
+      "fixture_set": "other",
+      "bytes": 340654,
+      "sha256": "03fa56f5cb0afa21b4c38af8c5f7a3d11f5329fc33aac943142b74c45f492279"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_01_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 38044,
+      "sha256": "2ea008cf07d4b924b89d8c71773d00067a75e116f9b1ab848034bd51bb7306a7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_01_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 49645,
+      "sha256": "ac01ccff5acbdce2e7cf813af2a6e8c6d6c8c0a48d0529159c6d808fb32110e4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_02_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 59010,
+      "sha256": "8117c77a4cfb95fa5ec76d94ead8e3d407802f1639f8c2a18ff6c8833298ea86"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_02_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 89901,
+      "sha256": "56ed91845559a2d1e94a1af3eeda5718190909c6bf9d634bf1a48f8021557131"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_03_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 73653,
+      "sha256": "84a157ea60d93521a376f369d6cd58ea4417d6877c69df2d6fb8611831fc31b3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_03_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 77623,
+      "sha256": "29361a0eef4d277a6471b75c2806ba23afd07fc8da84cf6a977368e11b5a3862"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_04_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 75471,
+      "sha256": "51cb0a5417fcc408ea3b54691917a204ff363a7e75a01cecf9c76912e9bbc78d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_04_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74770,
+      "sha256": "8403e875e1eef2e77fd22b8f84b9cbbcd36d3de3fe626c2e8c6741ede2e2f78f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_05_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 75329,
+      "sha256": "3f2f309e08143bb430d78d912158e5b38aa1ed3514734b69daf9604830e66815"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_05_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69966,
+      "sha256": "04f6102fd9de16a2a2ce81f72b71d90bd32dbf686f6a7062ac5d0372a974026e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_06_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 76777,
+      "sha256": "09e91163119c722c28448e20c64756dcc2e3f24bde7b2f71b75acd9e8f9db374"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_06_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 80584,
+      "sha256": "1491a35f690cd763b53e02a66a50170c9123e1f590bcc9ef26e6bd07837547ad"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_07_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 61231,
+      "sha256": "b9f31c088f1a4f2d2f715447079c9ae2dc955135fb45302a9061b3261bad0bd6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_07_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 61801,
+      "sha256": "fc0a504a87c1c93d0a85fbaf03b39cbf9dcb087e34384b2fa152c1299495c785"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_08_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 83962,
+      "sha256": "ef98eaed0fb8df6c4322fc55f1d0a0089225dd284182b768385f29f24373402c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_08_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 108035,
+      "sha256": "29a28180210fb629c067c88745aa962702e0dcb34b8368abb10cbf0a634eb17a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_09_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 91507,
+      "sha256": "bf0952ff9bb39c89c493f8e43bcb508da93908ec02fc39ba46a9cde4eb5b8c0f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_09_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72906,
+      "sha256": "007c68d8941ce42a28243b2326f17f7e5b615ab573883afc61250c9e9ef6eb13"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_10_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70556,
+      "sha256": "22ec94c40767d436b1ccfe9a293c2a9ecb8182bee501c4ba4279528319a27649"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_10_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 67123,
+      "sha256": "3f7bc79d8780c2cc5227198e41efdb3f1a751967cc85027c66fcf0f4779a14b3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_11_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74699,
+      "sha256": "0acbe7fbb6360e3a4f9293e76a219a32557b2b2988b756d035fbafa24ed4a65f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_11_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 87926,
+      "sha256": "30b352e8ec54f12b3f2c275498f4990f03acad7435ce0f8570917e95c487f71f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_12_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 139069,
+      "sha256": "62b96591675a128378c48988a275f307ee5a0c783dcdb37e45bd4925e5dab3fe"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_12_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 151029,
+      "sha256": "c0d1f97482a2bff79bcbee7f224a963922565184884ff3df52b2e7b2429a860e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_13_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 140885,
+      "sha256": "8512fe3fea58ad0eb7bc12ba04b411adc4ce96f0b37341d5e18a4cd43283f2e5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_13_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 123473,
+      "sha256": "0b4d975dedec2cab6823584aff8c05debaa736f42fa61e2ccd2eb87908d2b06e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_14_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 85179,
+      "sha256": "8b3c7ab7a1717c654552f6a664777216b3cbd585ffba0c6731b38e6d26ab1f3d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_14_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 83466,
+      "sha256": "2a2d00bb1ba07015bc9147d2868e7bc606913f8a913056df1d4518494072c233"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_15_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 125805,
+      "sha256": "72a59cea9d12cd429b38bb083877bbc09e958c5fcbf37550d5200a4e479979d7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_15_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 125726,
+      "sha256": "e290f2133a9c96a34980ada692ed0b2a0b6d8045986b35d28c18df5d931347cc"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_16_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 109552,
+      "sha256": "32e8903ebdc7aeca726d674014aa0a9c9196c9c1d58fb7c899fc651141b8d231"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_16_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 123016,
+      "sha256": "1b71d763cac5d40f259489e3f3678095ba4fc36c04c2efa52f368986b8edcccb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_17_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 64409,
+      "sha256": "7c538c54215db9d7eb12835b9aa090ebf9fb95931be2fc35574ffda70115b479"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_17_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 64222,
+      "sha256": "eb49f9105310d2b658cb714db27a5d47fb11b9e79963cda1758ebd6e9aa99405"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_18_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 53175,
+      "sha256": "743fc91e75b6ee7afd7d2be05afdf88ece4210c6905467d5b48856edbe4e9b76"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_18_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 68608,
+      "sha256": "d51a55e94abdf2cd6f17b5c819917ce60f2e8aad3a4f0c0520500577dec03f79"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_19_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 128618,
+      "sha256": "59cab0c37bf8d95ed2d30541caf5c4978ae33ec1c7a8bd120d9c240ac76e16d8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_19_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 135267,
+      "sha256": "626cff3608cf6754375b54451f781ccabb3e2d79c65c27d8062ce324606c8282"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_20_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 127204,
+      "sha256": "7328fce0bdd7d6776a4744784662313151d24a1d202415ef14c027065f41a607"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_exact-eigs_20260910_142137/figures/mode_20_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 132982,
+      "sha256": "feefedfe105a334056532d530ae08d7d660105ac8bc707c0db1e7e762fd3430a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/campbell.json",
+      "fixture_set": "other",
+      "bytes": 306,
+      "sha256": "20162667311754e4b82272f1fa88c938b3a4f3557c80bd058616cc1dc73c4970"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/campbell.npz",
+      "fixture_set": "other",
+      "bytes": 83888,
+      "sha256": "c97b5878f777334017bfd41a8160866ebc06da346694bda0bf071f50da82cf5f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/campbell_rpm.csv",
+      "fixture_set": "other",
+      "bytes": 11271,
+      "sha256": "7c083e176117e35336f6744c129dace002830555e89dad5ffc9fff4ea2c97f17"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/critical_speeds.csv",
+      "fixture_set": "other",
+      "bytes": 3778,
+      "sha256": "260a3dd286c111c18e539d1c939ec8d3b13b9d07fdf1d1824166e341896cfba0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/campbell_diagram_0_2000hz.png",
+      "fixture_set": "other",
+      "bytes": 295211,
+      "sha256": "981646436670561f580a8acba4fd1798500c4a137306850e91726acf0a2ec3b1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/fem_mesh_rbe2.png",
+      "fixture_set": "other",
+      "bytes": 340654,
+      "sha256": "03fa56f5cb0afa21b4c38af8c5f7a3d11f5329fc33aac943142b74c45f492279"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_01_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 38044,
+      "sha256": "2ea008cf07d4b924b89d8c71773d00067a75e116f9b1ab848034bd51bb7306a7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_01_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 38265,
+      "sha256": "0963645f2147e0a4e59c047d47d670e0db0f8b56067438a048f551f1af3cb1b2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_02_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 59010,
+      "sha256": "8117c77a4cfb95fa5ec76d94ead8e3d407802f1639f8c2a18ff6c8833298ea86"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_02_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 58313,
+      "sha256": "e85fd670e89f9f5c19b16f3f63599a05eaf7213582dac6e94bba3416cc1231f2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_03_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71926,
+      "sha256": "fc83dd8c550cf74cd599b8819e0c9f152ab4aeccbaff33ee817a080554284d6c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_03_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 77420,
+      "sha256": "84a53c2ef6bc9524abd802c72a063701cabdc2fcf7b6bf9e1f35ed61ea4d8a4e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_04_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 75185,
+      "sha256": "8806be9882ff23d7285896829a3f1f6b4be24bc152f44df7a7c96a59dedcb398"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_04_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 76674,
+      "sha256": "7653dd8c3eb2b304327b7e1ed2181934901d4787e965b547e5d2c1918392801f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_05_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72977,
+      "sha256": "662c78de216836e438642fff9083bfc2d62fe5175cddb64ba1e8fb961116ad23"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_05_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72555,
+      "sha256": "2795dca227aa6c42b89f9b4ea5ed07a6c4c42e385c1e484518688fc8df531bd8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_06_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74905,
+      "sha256": "705f72fedfcf60587acf6bd5d2e6079988262a4811ccf613a6c3ad1f963f8611"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_06_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 135724,
+      "sha256": "a5b8bc22824679d99c4881bd8355a60d15cc5684c5821a21c00c16012d6cc545"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_07_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 84070,
+      "sha256": "c692b9d0a6c93687aac77b6ca8cdf18d8f83a1ef0df9dd1b3abdd242b7754b8a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_07_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 62101,
+      "sha256": "fc04b95ed7e60bb246c16d44d1ef95fa3203afed0baaa8e22879ab4b536b8b4e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_08_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 90416,
+      "sha256": "1a8a806d3b371e04d9d816ca7c9cb530f36c3639c76fd5369b45184441b19cb8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_08_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 128407,
+      "sha256": "76898e96f5c3e5a2b2626527e8fc3744af313386c581ab3c76ac672a4d57babb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_09_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 88377,
+      "sha256": "ae224a3c5562c17b6084227276d12cd65979d11116f4482d393e2d078406368a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_09_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71555,
+      "sha256": "5651ba7be74c5ac0ab4d798dfad83cf108c3708751c19c9909c279a7c591783e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_10_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69644,
+      "sha256": "de4ae4198d5f7c8c3cefc7934ea868cc8ea9d22db85c8ba56c149219ee9da7da"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_10_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 101352,
+      "sha256": "d8a8e1214b4cb3097047c06adb9665ab47f5268a603e0db400df8b5d2844c2f1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_11_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74144,
+      "sha256": "eea5d79fb6fe5698dccb7511bd76332170c1bea39d9e1f0e8de87d0f62ce930e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_11_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 116687,
+      "sha256": "442cbd8ab4c10c4fff238f89e93a9cfef65b22e10840dd6eb30769bed06f9c45"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_12_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 136236,
+      "sha256": "3a6c3f05f70f794d1754cb9d5fd6dfc02181da42c97cdbc676529e2edee78b80"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_12_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 99093,
+      "sha256": "f493709b6ecdd1e37f3f5f80dc0bb2b0200fd2d4afe36b67baae068fbf8e1b52"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_13_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 128150,
+      "sha256": "299a049438fc8d2daa6d46ed471573c8891e89fe21b0978c5e2fa2f9d432723d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_13_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 156931,
+      "sha256": "d382d64b1214215c8fe3d08952bf1354132fa9c55eb612b8a3e2014c343f33c1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_14_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 84966,
+      "sha256": "1fc444058d2abe2a633da5014745902182dcda9732f71df668153daaf0ad61d0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_14_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 65536,
+      "sha256": "334c4668712c857eb77803599efcadda7c091692524a654fb4052480bfed6654"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_15_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 122057,
+      "sha256": "0c1402922760322226047b11ed58c8d64ef8434f0e1a51e2402679d9302c9f23"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_15_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 129662,
+      "sha256": "6fa2911dbe10406ea3bb5e409970ee57e1e238ef6fa4a33ab404a9a85d040de3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_16_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 121989,
+      "sha256": "eab79781a25580b3516df8fe629c5d1e087dcf02ba61286c1661ad341d949f01"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_16_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 67968,
+      "sha256": "f0e13c527d945bda5516625bfb4066cbd970a265e3e51666aaf7bc415f83dd1d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_17_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 64538,
+      "sha256": "31fc99c2ede8c2c6d1c7156e317d5f734cce42748364939af4659333d306ee04"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_17_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71148,
+      "sha256": "8121cd695d67cd7475327b275f6a62e1418249f8bcd79063fbe03f25acb6a332"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_18_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 53033,
+      "sha256": "1bac41ab62c3a5e8b1541c08b6563d7f62bae3f0e0b1ae54c7e40e9ed74c8fd3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_18_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78985,
+      "sha256": "9202228ce8b9b39e8258d1f957de3ca2c17773596b577d7f444ae8b188446360"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_19_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 131390,
+      "sha256": "b6fcde709c80a3bb02abd5b01309a941bfb8a5c0f67487f51811f6ae188ee367"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_19_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72526,
+      "sha256": "d664834e280ac863be5f4b5f283ce9ac72594f913f3965c63456c2c7dd42066e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_20_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 129786,
+      "sha256": "c7df22adc6c49dcbb29a9bdd06b2fb525027d4c52e60799a62d426a62c379b98"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260911_093338/figures/mode_20_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 58356,
+      "sha256": "cfa65793cab5c7e06433491b0372f6a8e11233bbf1c2a3c71ca6409981b5ed53"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/campbell.json",
+      "fixture_set": "other",
+      "bytes": 306,
+      "sha256": "20162667311754e4b82272f1fa88c938b3a4f3557c80bd058616cc1dc73c4970"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/campbell.npz",
+      "fixture_set": "other",
+      "bytes": 83896,
+      "sha256": "f0ad3a66f2a5c122e57235272366dcbc23d44b94f7c802da13d679c398249661"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/campbell_rpm.csv",
+      "fixture_set": "other",
+      "bytes": 11271,
+      "sha256": "d43f8042487bc208be117760c707c85e664d812b1c3a256a7b349d80fc62cdd7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/critical_speeds.csv",
+      "fixture_set": "other",
+      "bytes": 3778,
+      "sha256": "adceff8cc772f27a5bf9a4345c58817ac4e03885a677bef6f3a338d1cd5180f5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/campbell_diagram_0_2000hz.png",
+      "fixture_set": "other",
+      "bytes": 292688,
+      "sha256": "b1b09db952f8283b997c815d69ad80668404e3598f36a62083034d0b82aeb698"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/fem_mesh_rbe2.png",
+      "fixture_set": "other",
+      "bytes": 340654,
+      "sha256": "03fa56f5cb0afa21b4c38af8c5f7a3d11f5329fc33aac943142b74c45f492279"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_01_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 40173,
+      "sha256": "1411762ec4daa3537887b8b62e4d1cc690d6d2a476e8b40995d4eba2db76804d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_01_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 38604,
+      "sha256": "48a77c7bd9c8aa9cb535ac1837456c0a6ce46234e61ec62ae4a9dfdffb18e38b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_02_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 81957,
+      "sha256": "79ec68f697f7ea2e680344c89b0d6382ac940cee4d4a97ffcb1400c8234afe37"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_02_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 80598,
+      "sha256": "9398c70bf1b886465eb1719d0aff09bfbbe1ddfb428c8c91f4fcc00815d3d048"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_03_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 81527,
+      "sha256": "be47a2498f3823ff8dcad229c7da1adb7121d1bd7b623a9c99b9c94cbbd9a004"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_03_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78457,
+      "sha256": "811947431c9c9b979a16ca61c0d963799764802b1ca870a0fe3106b2d3ba6033"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_04_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 84638,
+      "sha256": "2b2ba06bc5c6d500d5085cf0dc7821215075405b2109271cde368949dfc15270"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_04_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78184,
+      "sha256": "71b4c1918144eba945eda9f1207881e4c5856b63f0d1a7abd62d26976bc0aa48"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_05_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72997,
+      "sha256": "f8d27bf934eb0d52e2841d7a875274dd912f730f91a5188c3bd44ea360f292ab"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_05_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 145893,
+      "sha256": "96b66cfd6f4631cad2f5846434261aa3d48f74a2b5fc5a00e1b91ebbf5305633"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_06_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78105,
+      "sha256": "e9940510c275f0b26c88da8922f50818d90d18f929f271261568ad39be482b0f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_06_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72657,
+      "sha256": "640165d40c0e71b98dc052fa4259e72235c1a0e872e54368e446f7932fc43fec"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_07_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 79272,
+      "sha256": "bd80ae6506ae220df820ddafc424270e238bdc36bdf91ce3250be94ad968340a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_07_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 79590,
+      "sha256": "87557b1c81550d20cea9e19a742daf61c4cfd6a95c3b62186b2f72ff0b767530"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_08_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 91449,
+      "sha256": "61f85e3eda29751b590dda512492c41f940a5ce82bb46566671a2061928e2ab9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_08_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 128341,
+      "sha256": "555583648af7f1d7095578c0d948f12adee0d889bc43484bc082f88ed1a897de"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_09_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 88137,
+      "sha256": "c8599c26fe6d199b7b99b97b9bc0ebf6f09d752cc2c06f4faecbbd45459ae46f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_09_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71731,
+      "sha256": "9590aaf2b732a716fa6343c826eeae8d587e1e7aefa0fa1477775bca81d70dc1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_10_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74231,
+      "sha256": "7ddbb5f22692bf68f0870cc884165b6cd39105ef7c5aa96fd9bd173f62568049"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_10_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 123610,
+      "sha256": "4909fb6938ab31d4fd0c007af0fe1fd6f48a7b222b312e029f759ec065137ffc"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_11_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 75231,
+      "sha256": "bab4b87d6b32b337223e757df7c0e31dec2448c506157a0b0121efd3fea6c41d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_11_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 103054,
+      "sha256": "ec90adcc85c6e64531f9e1ba08a1a037cd441ce2e755ac9669819f34229ce613"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_12_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 142300,
+      "sha256": "f20b9fb76ebe13dd644c88e93c8374e3000b94c66fb5db7d5bad31195f05471e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_12_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 82972,
+      "sha256": "32f944dafdd20df5d4e22f406521a868173f443f9abf94b1979a27f71012de76"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_13_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 148574,
+      "sha256": "9a7115952a30baab35107f078fc86eb18c4a8dc6d508a647d64ed883af7963d0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_13_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 164733,
+      "sha256": "351d4b8df840429fec82d4bd07dd22f8f89f770c4c9e8ba120e17067fb4d715d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_14_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 82834,
+      "sha256": "07568e8b826add8acaa5afc4c8ae8733e6bcc4b5bfc2a6607db055ad7f0bae93"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_14_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 90994,
+      "sha256": "24c0e4b54e4438b49ff618337ab3b84e327a44e8ebe5fd21b3044219fcea5479"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_15_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 127780,
+      "sha256": "789aff6e3f4c7dfc9294a00e6a8aac7fe408d85f324d87b425e4bb2d5371e68f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_15_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 141645,
+      "sha256": "61f7340600cfc9435b61b6e980be9a969941fa4c66839bfd237dee8b2ccb969d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_16_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 130175,
+      "sha256": "510e10847b3aea3324fa759fe6e831ef10aed495e23af00807ed0f5e30ef5516"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_16_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70288,
+      "sha256": "75044152cf190275cf0bea944f3710d403ee9075dc2d4c7d33e02bbd5419e3b0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_17_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 91161,
+      "sha256": "d8ed1ab2a4c47d369bf8976955d85e3e881b838953823c32f58654898f698e7b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_17_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 64910,
+      "sha256": "76c96139820bb12fd395fb3b668abe5e5104d87cbd2109475abd0e4faa803466"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_18_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 64835,
+      "sha256": "cdd41d7e194f9eb342a1915efc4072bc70c61785f2974619163804e15f66bc31"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_18_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72853,
+      "sha256": "face7eb62bbfae5fed799832c65f70fe0d04a6b8c541c126995172208d905a3f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_19_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 133920,
+      "sha256": "c2ee0745e6c3179cec38caa2d214b80d055183a74c50c21e4025916e830dd721"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_19_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 77631,
+      "sha256": "5ea58e4c49e2a6bf7569f78d70ba0e24743e8b9d931f19002103e96802b1a90b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_20_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 132578,
+      "sha256": "bd1d3cb943f583123ce35d5958546fce9581a00076b3c00c8948d744e065506a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260914_165941/figures/mode_20_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 82059,
+      "sha256": "428da608dece4b09f0e44708530617bb83889464186fd0fceaa9fdf088b0546f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/campbell.json",
+      "fixture_set": "other",
+      "bytes": 306,
+      "sha256": "20162667311754e4b82272f1fa88c938b3a4f3557c80bd058616cc1dc73c4970"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/campbell.npz",
+      "fixture_set": "other",
+      "bytes": 170034,
+      "sha256": "f8fab7d65c09ef94dd298e4f13c487f349f47b9bf336bf0eafbe8ca6529c004b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/campbell_rpm.csv",
+      "fixture_set": "other",
+      "bytes": 16631,
+      "sha256": "72acddbe41b367dd70597fb98b893bf6e39abeef5343f98cb1b4626954aa4650"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/critical_speeds.csv",
+      "fixture_set": "other",
+      "bytes": 3677,
+      "sha256": "17e0dc6bc78ffc18e0bb2c654df8c7c6e4c3ce6aba2fde00fe9f74e15333cc00"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/divergence_modes.csv",
+      "fixture_set": "other",
+      "bytes": 5109,
+      "sha256": "32e5cbc13f64921eded78ce7f2ff6b3ecae47234b3de999a1588634a5fa74a79"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/campbell_diagram_0_6000hz.png",
+      "fixture_set": "other",
+      "bytes": 232105,
+      "sha256": "7969bc50cb18e85fd1fc48f8c0a26c6d96653f77ce075c325c23b2cd3f00df76"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/fem_mesh_rbe2.png",
+      "fixture_set": "other",
+      "bytes": 340654,
+      "sha256": "03fa56f5cb0afa21b4c38af8c5f7a3d11f5329fc33aac943142b74c45f492279"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_01_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 82123,
+      "sha256": "5d662abea6272a976b78ef6f078d40c2db371f0be4771fd38236d6c0ff1378f0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_01_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 80575,
+      "sha256": "44a98636489133b3ad0084923b11f354f27f668e05d8776ff5fe340f1a8e100e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_02_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 79401,
+      "sha256": "7056c5ef375d67322dd404808a976c7de3360b74a1890a2998f58181897e9cea"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_02_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 77539,
+      "sha256": "307dcc15dc469fe171f8b9346cd939f0b7d7634a85b355e291374cf276bc7a5d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_03_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 79935,
+      "sha256": "624b7c0781a954f1c17a46b319fd4b0cc9ac149f4a7b7c8f099dc06e6580ec93"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_03_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78424,
+      "sha256": "3fbdd2406c9816f21491ccca43c5a40ec5a5274561fd55beedba4c159aa61ec8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_04_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70146,
+      "sha256": "e6bfea7bbba59630b30349209d785de4d3a7041b13270b47a95062faf274f8e3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_04_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 138650,
+      "sha256": "e6eed19ea6aaaf31bc11a0ecdd41b942a5cbfbfea1b17b6ff1d1dc1d3cd00d27"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_05_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74806,
+      "sha256": "4f959e3f68aa4210ac5ad99045a152284f11a357d23301af887ce13a14cc3314"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_05_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72169,
+      "sha256": "eb50e0421020e61bdd485a3493c9dec68b239639cad2cb55b780166a4c351206"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_06_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 79012,
+      "sha256": "c103c9cdcc42b06beee5f9f1be3b16ea7e8b6e8bc2eecae478c3523335bfa101"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_06_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 79045,
+      "sha256": "896603dd8a0e05627e24dce56b5c8af40f574ca88f5a374924e4fbd0c30a9d7d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_07_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 89772,
+      "sha256": "c486a463b0edf4a455fd31deeb4d553dfd56f0918c9f0dac4276baf7c248bdf2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_07_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 136566,
+      "sha256": "2630f623704334f1326bbc2989b8003f8faf301b9c16cb4af559119f4fc17347"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_08_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 86491,
+      "sha256": "9114e8831faba454f56a8ea0843740fd2069c3efff70d90dee4f5915730324f9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_08_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71834,
+      "sha256": "b995e9c9da52fee80a51024e466238b77246c43bb37d593c4d6fdb3e62e77db6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_09_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70500,
+      "sha256": "a45596173a34ace91e022d5335a5f61af0bcdd40f0ccc32896829c61ad255c10"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_09_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 122618,
+      "sha256": "7d46b5beeb648f2f9a7b211806fa489637bcfc9a4b1b4c8d27a31adac8c9e1ac"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_10_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72768,
+      "sha256": "c9a31109f3bcb941a9b474049e62d447cde94a021b28a001f6390649d1ef6e23"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_10_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 102144,
+      "sha256": "7b32b5280537d1ba343fe1a20587284dbf97f006fddf2a8326cabd5c768ef7eb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_11_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 64073,
+      "sha256": "1d8f7b3cc3ae856ab29e6ec2334d54e2e7cb37c1bbf87ef1930620eb378fe682"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_11_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 66040,
+      "sha256": "52127bc3d9175d66e30b3a9f50359de9414dcc7591df4d9850bf63e0553f9acb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_12_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 102347,
+      "sha256": "a636525d4df78761d8ff2c5986d55813b0635bcfa1a05570f1637d7b3a27a80d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_12_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 114804,
+      "sha256": "1df09887701dc8447af8b43087a832bb9a2ef2fa430f7b40465e75d7986758d1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_13_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 119774,
+      "sha256": "d346416042d8ff53e4d367882afb8979f02b28d924c35d25ce2c54c23ecc6412"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_13_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 156887,
+      "sha256": "1179bb682330dc3093a39ffa8d965624a10e1305f626da542c28d861d9494833"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_14_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 119300,
+      "sha256": "3afbaad2d90134c3a4eab92f9bb4e7535fdacb07c7e81cc98f8d44b84ffa5bc8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_14_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 113932,
+      "sha256": "93f57600b58affc66852dc9cc0a1975b7c465ae4ad55f58b4a2aa46ec7d9cf5c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_15_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 108173,
+      "sha256": "61066e1ef38df37a8f2d8ccf36ac09dae388de32aec46d24ddb92aa582562f00"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_15_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 134762,
+      "sha256": "bb0eb6ddf62c0240019b8670df431927b2a400cfc5ac183098f76d029d8172bb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_16_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 91206,
+      "sha256": "667f9aa0f0110e087b6fa04255b297f967f49bcfa602399622b36f3063a7a4a9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_16_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 90801,
+      "sha256": "652e024ad411ca3ead61be0efcfad7731440eccfd679e33aea931fb2500e1a3e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_17_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 65081,
+      "sha256": "430239bc06f18abf663f936a4850fdf6475d9f4422980238d81af7cc973ff7dd"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_17_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 64935,
+      "sha256": "d5944e017023eba7e4a5189cecfe68907457293495ce6b7dc5fa0dcf4a8f0f91"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_18_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70667,
+      "sha256": "72a2205aa56ab4add5b0e0f85db723fdd6d90e41080fee136e9aea4317928f2a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_18_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70412,
+      "sha256": "7c892065b7bbfe095681735b69ed70ecbd2ab3d3e5e330f3cc43d29646b39db4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_19_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 141913,
+      "sha256": "d03d6aa08b2ec292c9c03b7ffd2e4bec4ff23f643cc69de7dc7bae77cb61e9fd"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_19_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70196,
+      "sha256": "b8727d795c0caa4b87be2c5db32390752409f543a575540957ba1a7ddc46c74d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_20_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 141179,
+      "sha256": "90423cec389671ff4e45d28b6bddaefa60d750015e25e476792f49c9a0560db0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_20_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 134984,
+      "sha256": "20acbb8beda8be3f491dd43d6d8d4b7acc09d9eb46e3bf891107af227e4d9d02"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_21_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 93449,
+      "sha256": "f3eca513f79aca4163fcff48e6c5aaccb6082ef4a6086243c291cc66ed4f33bf"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_21_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 93639,
+      "sha256": "b6047ed791e26d194764c63f963c50ae228b3d75d085b11b8f598886a170ffe4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_22_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71744,
+      "sha256": "d2b76d363901f5b80ebf5ec76d732ca18fa10944e8151a1042c930fa35f454c0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_22_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 77850,
+      "sha256": "409b9454a4ec7085fa520bc39ed171cd199490b1473ab54e9b946f323b48c050"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_23_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72963,
+      "sha256": "5d2a745f12c887f813459dd84fe4d53ca3ac13c8f6e4558723381d7d817af122"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_23_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72947,
+      "sha256": "bcc4826114029c5cb7d9f974d3e4b2da75192208b8eb9ad4fd4bc80f5abf7df6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_24_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72996,
+      "sha256": "f25afa1ce7fd1832e9ee19edc4269dce20dad6a74a076a558ac0c6baf55c25f2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_24_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 73154,
+      "sha256": "19e862d2358095ce3e5211fb70197e94a0aab5c093d1951edf0a8768f7b7f81c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_25_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 111501,
+      "sha256": "20a8ebe6a99b7caa40c891d860979d7a883c08dae9385d4b85d4372b3d36e8dd"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_25_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 144422,
+      "sha256": "57ac54d097cd24a9829bd025ed3f1649295436364ad15ae4bd1df5f62d51ff11"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_26_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 113545,
+      "sha256": "f5e50d89d56414d797f27e362376fcb502f1753cade3f9f3e508a40bf2eb4e4f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_26_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 114135,
+      "sha256": "b72fdd8ccde0691057a23246fc7885d326e0446b0a3def255496664f52f366ee"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_27_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74976,
+      "sha256": "70d1831f4c3488eec85bfcce812bb7828497a29e9017f457e4e63f42709750a0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_27_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 73675,
+      "sha256": "65fdb787fd4bffebe2c5a3367cec92794f5d2c1c5b78f98b974d83ba5c098bc4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_28_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78522,
+      "sha256": "e47d2b9a65e9c823c7796d8a8fd5f9eae67593dd7867ec5ac457fa47875e31ed"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_28_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 82559,
+      "sha256": "5f4944cf49e33add779f7d697d346b265249d6803a53ff790298544009328a3b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_29_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 160600,
+      "sha256": "af5a999c26eacc9de2710f7e87156332b47aeeb63edd0a56613151adcc7ff781"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_29_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 77464,
+      "sha256": "cfb83b0427ec471c3a2425c730a0c759ed41c99ece8be4dac5063cafde61c29d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_30_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 124879,
+      "sha256": "341f1a029e54b516ac9ce9816da1043b935008dbc125cb7a459f9cea0dcdb96a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_campbell_prestressed_exact-eigs_20260916_164111/figures/mode_30_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72595,
+      "sha256": "33c4c084e5b3e67ada59316287f3e9ba934d1c49e19e7a6f924cd2876b7d62d4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_matrix_audit_20260915_121741/nelson_rbe2_rotating_full.mat",
+      "fixture_set": "other",
+      "bytes": 144152554,
+      "sha256": "c9053d6f719d914c3bae7922cbea2ec39578de87ed94c81cb668349d90988cce"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_matrix_audit_20260915_121741/nelson_rbe2_rotating_reduced.mat",
+      "fixture_set": "other",
+      "bytes": 180663509,
+      "sha256": "f8f9fcb3ebfd2cee13164373d35f42456db36c40c43ce2dc453261c8825f7f4a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/fem_mesh_rbe2.png",
+      "fixture_set": "other",
+      "bytes": 340654,
+      "sha256": "03fa56f5cb0afa21b4c38af8c5f7a3d11f5329fc33aac943142b74c45f492279"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_01.png",
+      "fixture_set": "other",
+      "bytes": 39307,
+      "sha256": "98c3d9381023a217938a797085d79b432cb87a0396dd724d8d5daaf9859e6a46"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_02.png",
+      "fixture_set": "other",
+      "bytes": 60034,
+      "sha256": "2ffa7e1eda5c247b58f4c1600ee329c6418a75a2a8f546dac66ede75c919e2ce"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_03.png",
+      "fixture_set": "other",
+      "bytes": 74459,
+      "sha256": "624e8f9ef33ed548202e4a4a016565f06292c837b99a06ff7a083d0ef83fb21f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_04.png",
+      "fixture_set": "other",
+      "bytes": 80801,
+      "sha256": "17fa6ca1ef5fc0a7e93685a5618db3ab4dde434f6f9bea573a80e3b3ce77e6e8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_05.png",
+      "fixture_set": "other",
+      "bytes": 77018,
+      "sha256": "b1786903e38de9c5097a26e61db19cfe07e6e0fcc93c2ec9bf9164934fd3e6a7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_06.png",
+      "fixture_set": "other",
+      "bytes": 75156,
+      "sha256": "d2f1007eb8394f3350b126e8d22ee9fa73acc99d0d016c38b6a7acf7d2f5950f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_07.png",
+      "fixture_set": "other",
+      "bytes": 89234,
+      "sha256": "60bf6616a9bb8f1ee7535917b5ab75c302930d962402b32067f8549d43222ffa"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_08.png",
+      "fixture_set": "other",
+      "bytes": 92259,
+      "sha256": "72072dd986d1198cd546df76ed075c0713cda74812510dd1200d7d14eea64602"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_09.png",
+      "fixture_set": "other",
+      "bytes": 61385,
+      "sha256": "94838bfdaea82baf79b4e1de3c2c682ead8e71e32c8b0a9ca6c6675fa9b6a2ac"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_10.png",
+      "fixture_set": "other",
+      "bytes": 71077,
+      "sha256": "aa4687bd00b8dbe806eca5dcde91e7e5ce267a5a2677bb35dce99b356b287cf9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_11.png",
+      "fixture_set": "other",
+      "bytes": 75555,
+      "sha256": "19931e8b8b64f45628d33bfa9188624d98abd78aa4d769b15b422f32f98964c6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_12.png",
+      "fixture_set": "other",
+      "bytes": 138262,
+      "sha256": "dbbed347e297e3d68bdb3b7d521a187d722322bbee7dcb858a38e804bec4787b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_13.png",
+      "fixture_set": "other",
+      "bytes": 139592,
+      "sha256": "a637e5902211171bb392cf09debb85ae7d190d3f3ff38c60105565def0c5ae5c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_14.png",
+      "fixture_set": "other",
+      "bytes": 86010,
+      "sha256": "7b1e3cc10ccea5c73545b6b98ace00f6568067118bb0a14aad842650518582c5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_15.png",
+      "fixture_set": "other",
+      "bytes": 105616,
+      "sha256": "d3c58f1c688f8ab2f1b7a863aef5a3ebf20bb227fc5257e7d263810322eb7c77"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_16.png",
+      "fixture_set": "other",
+      "bytes": 117503,
+      "sha256": "d674e093d2772a9bd44f73290218b352985ffbb79b2e04af4e9092ce298e115a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_17.png",
+      "fixture_set": "other",
+      "bytes": 92935,
+      "sha256": "799d62cca1b8fbf1e7291cf7f6499f7bd11e1b86d9524edf6a92ccc2d750abcf"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_18.png",
+      "fixture_set": "other",
+      "bytes": 53658,
+      "sha256": "9a4b88b816205605b32956452dbf1fc892081a59a8f88cef1fde4cfc508d9d45"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_19.png",
+      "fixture_set": "other",
+      "bytes": 128168,
+      "sha256": "a87fadd84e922f26fccc698d0b6bf51caae64cdc4d3a82ec1352c741f6964116"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/figures/mode_20.png",
+      "fixture_set": "other",
+      "bytes": 130571,
+      "sha256": "3619b880be0d7415cd11a47563fedf0b255cd2e0644afe4aa49349ba106fa3db"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/modal_0rpm.json",
+      "fixture_set": "other",
+      "bytes": 271,
+      "sha256": "cd80f3ea1dcd73de97550cbc8bf89cf00186a6a28c7058b5667fe1ff25ee95f3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/modal_0rpm.npz",
+      "fixture_set": "other",
+      "bytes": 15835785,
+      "sha256": "4d18074b5f8dfde5285713277ac6bbfdf4ec04080afff69257fc620e7bd426dd"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_modal_0rpm_20260910_115612/modal_frequencies_hz.csv",
+      "fixture_set": "other",
+      "bytes": 1039,
+      "sha256": "17d0a0226a91ee8adc457f7e9395b4e44e52b3967fe26596d2e1f0df460cb15f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_axial_displacement.html",
+      "fixture_set": "other",
+      "bytes": 1498306,
+      "sha256": "e38751afb7bb4d821ac151609ddf2092a19e66e8e0cc4f9908f3f1b510f4481e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_axial_displacement.png",
+      "fixture_set": "other",
+      "bytes": 76511,
+      "sha256": "660effdcc6bcf3f588b7a168411fd604af7dde84e1c7b2f5799bc2390fa83675"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_displacement_magnitude.html",
+      "fixture_set": "other",
+      "bytes": 1498978,
+      "sha256": "94bb71f90b3c551af0e7358ff90017b32aa205d9bfcfb62045c4899749b601d6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_displacement_magnitude.png",
+      "fixture_set": "other",
+      "bytes": 98649,
+      "sha256": "45a6a09341ed428eb0d7d88a797e8716a97497b78302e871d8d7fef7e0a7b456"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_preload_20000rpm.json",
+      "fixture_set": "other",
+      "bytes": 146,
+      "sha256": "00af5f692cb903d9ddc2112690e6cbc17e333bccc501d19251ecff393707074a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_preload_20000rpm.npz",
+      "fixture_set": "other",
+      "bytes": 1173957,
+      "sha256": "284c22d99b7622da36682f239c1c766a3a55f89f5a7c7cd48ddd7f5c7ebf53a2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_preload_summary.csv",
+      "fixture_set": "other",
+      "bytes": 239,
+      "sha256": "b9914d5a9bc3b2c18d67f9a9b0787ebc6bff62a22878038a9a37b1ea436c594c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_radial_displacement.html",
+      "fixture_set": "other",
+      "bytes": 1501586,
+      "sha256": "f1ed7c5d6543715c25fb8d436e63f4259458222e865759e03324a2c194275186"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_radial_displacement.png",
+      "fixture_set": "other",
+      "bytes": 105216,
+      "sha256": "7640f010379a208a63876f2a77fb0261bc6e4e5064620a138eff8f9a3b181079"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_von_mises.html",
+      "fixture_set": "other",
+      "bytes": 1499050,
+      "sha256": "80a28082328ccd67adb81b9abcb50c632b875d4128973053c427193a76031fb5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm/centrifugal_von_mises.png",
+      "fixture_set": "other",
+      "bytes": 81205,
+      "sha256": "f033d21517ec3fd1d890c541a5af12d25bc02ce2e339a65f2ba858a40f6c6bfe"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_axial_displacement.html",
+      "fixture_set": "other",
+      "bytes": 1498042,
+      "sha256": "e13bac39cc4d44e7b376606720b8a280a20449eee91a08a3c5a62d95e12f9b9d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_axial_displacement.png",
+      "fixture_set": "other",
+      "bytes": 74857,
+      "sha256": "0113057cecc3cbaab5f89aef29624531610b19395730022cd5bcec923e5c1ff0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_displacement_magnitude.html",
+      "fixture_set": "other",
+      "bytes": 1498342,
+      "sha256": "040aa454054b5211f1a8c16873df864d591cf2203cf06101b144262ce6bd9b34"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_displacement_magnitude.png",
+      "fixture_set": "other",
+      "bytes": 75389,
+      "sha256": "bfdd127509d2e294ca0b9cf4ca5461016da5cf2f55223ce78950d0ad809c5604"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_preload_20000rpm.json",
+      "fixture_set": "other",
+      "bytes": 146,
+      "sha256": "00af5f692cb903d9ddc2112690e6cbc17e333bccc501d19251ecff393707074a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_preload_20000rpm.npz",
+      "fixture_set": "other",
+      "bytes": 1176128,
+      "sha256": "a5defc850f70edf0ca61209c53aab42e3f392c6c3486e35699b2448523b247fe"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_preload_summary.csv",
+      "fixture_set": "other",
+      "bytes": 419,
+      "sha256": "c084be80a5c38e58f260345c9a939852676dc0e8fe79d1b14cb4c206f266ad6d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_radial_displacement.html",
+      "fixture_set": "other",
+      "bytes": 1500302,
+      "sha256": "70883afa81b211ad60f4e037b5d8d1a014bc6a2220784d2b1d462b3b4e89371e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_radial_displacement.png",
+      "fixture_set": "other",
+      "bytes": 100605,
+      "sha256": "734b3b38fe6c091089920dba2d823056eaea0feb0e5d52657006b7490cccadbe"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_von_mises.html",
+      "fixture_set": "other",
+      "bytes": 1498310,
+      "sha256": "5bc1bf3f006c5cb77f3cd1b2fe47c873104a21d3d1b9fe3aa78fa3bad793605c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_altair_static_fcen_20000rpm_axial_datum_20260915_110821/centrifugal_von_mises.png",
+      "fixture_set": "other",
+      "bytes": 68405,
+      "sha256": "7152dd850a49370a5ee626bcf0d0dddc6de39e48db843d8457752a0550dc37a8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/campbell_modal_reduced.npz",
+      "fixture_set": "other",
+      "bytes": 8455,
+      "sha256": "7865d4e5cee35f10c6b27951e6996d63e903a2372f3b5057c8a3a7bfc8b0faf3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/campbell_rpm.csv",
+      "fixture_set": "other",
+      "bytes": 11271,
+      "sha256": "551e165bafc1229baca827cfe23ec539d8dad54975220b46f6a5b6aa12798d24"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/campbell_diagram.png",
+      "fixture_set": "other",
+      "bytes": 184716,
+      "sha256": "3de8b52b66751c49f3dc88786562c223395dbb714a082b075f87561cb187ff6f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/fem_mesh_connections.png",
+      "fixture_set": "other",
+      "bytes": 327267,
+      "sha256": "6fe9b1bbdef0b21811fcd6eedc804cbade0ed3728238240e40bae011c4b44f71"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_01_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23313,
+      "sha256": "63a9bef99b09a11d53f5e93910edcd540b7f13cacdbf18207435341466c39533"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_02_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23181,
+      "sha256": "5ee07ab87928cb889899b12b3e77a2c864d4e2dca1e524ec6cd25f4fb79b6733"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_03_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23352,
+      "sha256": "a74764e508e40c0fa529601e8d3c3bc520a7cba29e2d5c27d9891944871cdff1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_04_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23582,
+      "sha256": "8196b92b2da15f235840d6b7e6c4916f0f86c8a3230fd207487fb8768bf2bfb2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_05_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23726,
+      "sha256": "ba839722d9ea256ceddfaab11dd0dd04122fbde4242d9abcbef42d875b00ab12"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_06_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23276,
+      "sha256": "b6c49051878dcd707dfecae196a5e939514bde6986599e59a8178251ff8e1ae4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_07_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23467,
+      "sha256": "9f1cc0253beb07a43efd8c72ae968fd03e0755b023e4138a12d8e5779824dfd0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_08_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23458,
+      "sha256": "959153ed680682f05392e62be802a7a77a6ce4cc215e61d1687c22df66f1c618"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_09_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23493,
+      "sha256": "b945f5af6980e4d84e5bbd985c63aa4b9cd07185a12f1df9ff0a6cc763b10aa5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_10_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23367,
+      "sha256": "7c973800799e5f3d3fcdd10c4639fb538ad79c88b21b4576dbfb2032a03abb41"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_11_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23367,
+      "sha256": "13c7176303c3d533aa1e74c88dd4263ec63e4213d71022dbf818fd78ccf1dc9c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_12_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23541,
+      "sha256": "e5b1d5a09d21b8267f52eb47e59bf4034601340656700861f5ac5f9fa556ae26"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_13_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23550,
+      "sha256": "052193546be01ac3e6546116722181e29930fdaca3de539843c792a6b17db3c2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_14_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23295,
+      "sha256": "3054b4f40f5e3fbd0b16960217d13b5b6ad47c1f7fc85e94de4b696b0b127397"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_15_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23930,
+      "sha256": "99298c80b8ea1812ae86231a08d8e505cb0c2202bfbc345b03460cfce66ddfc2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_16_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74804,
+      "sha256": "0bb9a1311323d8772c7d454deefe80451979a51fae94f57a941fd4a4d6f40d09"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_17_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23866,
+      "sha256": "d9232078b760ce893acb4e59a5be34798eb9c0e080ac9ce65d8d26a29db22c54"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_18_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23683,
+      "sha256": "181ac4f6447b3ae9b68f7b22a4db427bccc3c19f4e01adfe1a5611f9966c3f24"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_19_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23256,
+      "sha256": "2b03f50a696251df90539e93a0bd7371260b4bcdfe86ff8f1e46be4033d287e3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131013/figures/mode_20_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 23493,
+      "sha256": "39dbcb964b47283c3119a294d4f9aa535617109daa44cff9f9e70a8677ffcbef"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/campbell_modal_reduced.npz",
+      "fixture_set": "other",
+      "bytes": 8449,
+      "sha256": "c741acb518f5bafdd2b976f4d3987152d838128fa8d40fe5f9b9ea7fb884a0ff"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/campbell_rpm.csv",
+      "fixture_set": "other",
+      "bytes": 11271,
+      "sha256": "b7317d40bba98dfd7c9aa343ffa291492badb653e18c1f87f80409bf8f72670f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/campbell_diagram.png",
+      "fixture_set": "other",
+      "bytes": 184700,
+      "sha256": "23d9b0da039fc6ec59003c206b0f654c2433f2aba12307ec18cc7526e363a9b6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/fem_mesh_connections.png",
+      "fixture_set": "other",
+      "bytes": 327267,
+      "sha256": "6fe9b1bbdef0b21811fcd6eedc804cbade0ed3728238240e40bae011c4b44f71"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_01_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 65809,
+      "sha256": "1798ac1465f0b3fc8ae582bb64712b27ac7047ba568aab6d316828c17b318764"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_01_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 66008,
+      "sha256": "93e7ef3d60e6acb827d78926ef79c0019fc8c525cc59312efa81fe489d0fe075"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_02_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69492,
+      "sha256": "9c226e15c2e8f1f442f55405f8b6cadb6acf1a803f813ec31401a7317d7c780e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_02_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 65632,
+      "sha256": "1d14808da07ef4d04332d19c74a76447ab40bda449d433a0be3a4c1accc7f8b7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_03_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78404,
+      "sha256": "9660da1f335c5a8acda0fa1817644100a5f3fb49368270ed11034b3cb93a5352"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_03_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78491,
+      "sha256": "439b51cbae23c6f6a947e18dd732b113a0885d317e27f2590431eba8b38b31f9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_04_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 58998,
+      "sha256": "12dc500907bf0d4d4942a1fd304e85c7022b8022c4c6573122abf5bf950bd1c5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_04_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 57680,
+      "sha256": "2d8334b6014b240e4827a42353cf2dff487f4565854198f0c6e158506c843c93"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_05_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 61350,
+      "sha256": "b04162f26136a9a7a4ce058278b2c7d7258dd2d3ad98b47928c68617ce24847d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_05_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 58354,
+      "sha256": "46becf3a6a09d260f12a74dc396e9f8b1b85cb8ec724bafbb784c987da1e5d7a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_06_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 68138,
+      "sha256": "009847600046b7841bd4a1ce63bba46c1cfd044a8d6365faadbf35157add4edf"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_06_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 68580,
+      "sha256": "d3898f3d8aa159bde02f7f24c97f4e9cc298151b54ebfda44c5cc6fe9c6b10c2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_07_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 63181,
+      "sha256": "4658fa8a7772c0d89ef3a8b48710901261b13bfeaa1f739107be8e78b263fe63"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_07_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 67702,
+      "sha256": "d58cd4dcc53bfddd7c33171a7ba58b6c8b94a582721402baccb10731ad191761"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_08_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 45818,
+      "sha256": "dbd0f017872d873f665ec45100a38f8c2f1142fbc4d64911d49d622c8b3a812d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_08_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 45156,
+      "sha256": "1bda676cdda81ecb68d5e3a69e6db9771060ce0a224ce0a92cd4fffeb324ed73"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_09_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 61374,
+      "sha256": "b4575a458ec70e7eff4da049fe337b70ebceb71b27546057cffc93017dea9760"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_09_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 61001,
+      "sha256": "e71319c4193d3fdf11cd827fcccf746e81f91db58b33f24c1e1e4cce7129b64f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_10_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 88730,
+      "sha256": "1789eb4f915895dddc9c1a22b851ebb39dfc31f0217195edaf0fe1da6f159c1d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_10_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 88772,
+      "sha256": "d0f8aaab1d04efdfe6770b37a1660a994f78578be9b4b806a463fb5031cd7670"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_11_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 92488,
+      "sha256": "a9caeeb66eb2efcc5c85b1f924600d8eda78bb1917ca48794ae58d6ad9891ee2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_11_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 84342,
+      "sha256": "8e03d440c11c60afedde010687a1bd0d162f52f3a36d0f6eb450b572c237146c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_12_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70239,
+      "sha256": "0921517cef1f5e05c6eb82a93966dbc6772c3963266ad59e14d41051aa3aede0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_12_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70720,
+      "sha256": "0bb91b4e74861e14ef43c766f081af08577abab4e7696dbde8f4500108707171"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_13_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74746,
+      "sha256": "9af1354599aaf4ff80cb148ac91f1e579783a31e64702e88b5733ffc3f8bd695"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_13_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 73618,
+      "sha256": "4f4c0fa0f78411d7e2a05b39c2e1a756cd893b35c2df8e4b0495b66f30f72a1e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_14_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 55170,
+      "sha256": "142e170ecdc80c9d67e102aff8d4a18e3e5a44065e435767806a8920cb7518ca"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_14_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 54744,
+      "sha256": "d4171a11c7778d9aeb984997a7f949d54a53426e2d66483ae3133a6d21c31006"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_15_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74586,
+      "sha256": "0689ae5de39e82b491a971aff42755bfa1097aae82f50fd8b35ce85a4bec9861"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_15_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 76792,
+      "sha256": "f50c79d5ece70eb8469623c0752b5efe102805c9712840345279e7d357e632eb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_16_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71467,
+      "sha256": "dee5c5c1c039993353018bfd0aa6c67ed36c9d9179ea9225e37b628ef2719cb0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_16_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 73152,
+      "sha256": "a37853bdbbb9d9e1d14098dabe61d8e8771b02cab39813960dc65fa9ec5a0424"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_17_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 86668,
+      "sha256": "78db7ef5632b1d62c4248fc360d8e5809c7ce74f729de91f3df29eee91ca3e61"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_17_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 86005,
+      "sha256": "7c62a707b502328aa552167ed92456c2d2941f9aedfa181450368b84bd81a256"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_18_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71691,
+      "sha256": "662e3e86fadbc71feb14572c0b975fb471d7fb6aa11d217d94a98b249a985d2c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_18_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71249,
+      "sha256": "f07db6230b659cd46803f0b8d35eea05a2564e94205c727449bab42751969447"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_19_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 61529,
+      "sha256": "ae8d5bab560d6c3686a0fac67e2dac2d00171b0940a16c3206ad304b563aadb4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_19_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 64031,
+      "sha256": "4cc609727fec43a6532b7220aa9971472965acff9fb18534649724cf068bc8d9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_20_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 66694,
+      "sha256": "74c16dc122be6bb780459cf6c7128f556ce59d0be03dabb4f035f9927dd179a8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_20260908_131314/figures/mode_20_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 104668,
+      "sha256": "836bae706b6eb649a6e6a2ed0c833158068ce3d295899fb989c2ff3c265acd53"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260908_154902/campbell.json",
+      "fixture_set": "other",
+      "bytes": 306,
+      "sha256": "20162667311754e4b82272f1fa88c938b3a4f3557c80bd058616cc1dc73c4970"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260908_154902/campbell.npz",
+      "fixture_set": "other",
+      "bytes": 84127,
+      "sha256": "49f7a70b66314791105ea805c548d67a2751253a41c9069dc71d942c54632e9d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260908_154902/campbell_rpm.csv",
+      "fixture_set": "other",
+      "bytes": 11271,
+      "sha256": "e5edaea4b0c0c7f25ce59bec64d145ced3ad5eb079c35ed0725a7700aa43f7e5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260908_154902/figures/campbell_diagram.png",
+      "fixture_set": "other",
+      "bytes": 126586,
+      "sha256": "4e056e4ec5bc9737cc5d068880291be69d1f7e881f3785f7cd5059c22b9a9711"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/campbell.json",
+      "fixture_set": "other",
+      "bytes": 306,
+      "sha256": "20162667311754e4b82272f1fa88c938b3a4f3557c80bd058616cc1dc73c4970"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/campbell.npz",
+      "fixture_set": "other",
+      "bytes": 84116,
+      "sha256": "d5dc1ad8640f8da512071667af8818d07ec135a1e5e1383066722b194a775129"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/campbell_rpm.csv",
+      "fixture_set": "other",
+      "bytes": 11271,
+      "sha256": "86d7e5a453af9381c70ca1b428a7e040e01cc36022c76127b724a65a3aefb577"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/campbell_diagram.png",
+      "fixture_set": "other",
+      "bytes": 127294,
+      "sha256": "6365b039c3617a1fef9508a3f2ec4b820505e64679f2a4c67addd5698bcb130b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/fem_mesh_connections.png",
+      "fixture_set": "other",
+      "bytes": 336956,
+      "sha256": "6abf5a6c2cb32cfdb24228f7821e74d6817a987158edb31179e7df754031b0bb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_01_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 68350,
+      "sha256": "c9ba45923e7f54e4419c05d3348681458b8ab042ae86caf2a9246139d25b39c7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_01_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70668,
+      "sha256": "972fb4c48bfce095bf1f87e885ef4170edbb5d43de43b4297aa6b8e6def5003f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_02_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 73626,
+      "sha256": "a3ff2c02fd89ca03d18ec46b1b29a6155c74e775cc1b3ec29e0dfa9c38001860"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_02_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71166,
+      "sha256": "2c0683208447a39a0815e94134234547d7199bb5e2e26b9f25db9602bf3b76f6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_03_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70884,
+      "sha256": "246f877f9a461cae2ba4c821234188538277baf40cf856936485cf4054f7bc98"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_03_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70676,
+      "sha256": "86ff0e708dd27c35ec0840aed25addd03a5264c059a003cec3beca42d671d45c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_04_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 56938,
+      "sha256": "b5be1fc65aa30afe0a2d00ff076a84585f9104ea9939042be7fcc593f10241e1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_04_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 58907,
+      "sha256": "919ea33412e405846daa424abe0080796fd1599541fc0a9ab548dc92abd17a52"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_05_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 60791,
+      "sha256": "e09bf3e55ccce790703611bb3e7e022939117db118f496d2a20de92fcd501b30"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_05_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 58156,
+      "sha256": "dd38b58631788d51eb955f0ba577c5ef22edb746c2a5dc0b11094b6d3a413fb8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_06_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 59342,
+      "sha256": "3e97298f876f2197d15f3f35650d11c827dd2f9a5034a32a17155eadd1972a87"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_06_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69793,
+      "sha256": "63e8a3721be8b417acbeee17b7d6466fdf1ecf6718436cbf4fe1d6c2ccf156b8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_07_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69518,
+      "sha256": "bd0fba202c955feeb6d71d58bcb31759a4c28340cd19a57b3795750e29674fa3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_07_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 68512,
+      "sha256": "a25eab00bf12368e89f68a1b0df9992f5b1ce7458bfc078322c1fea7737db9ba"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_08_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 44443,
+      "sha256": "24b296d24526e5d4b5b72cfb09d07252b43b11147bccb3b11236396c64855822"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_08_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 44020,
+      "sha256": "8f9ba539d6a6ec29f863131bb1591cd804c7b621b1c563305517ad704c120714"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_09_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 56279,
+      "sha256": "f453c8a5cce6e044d33c474db3c822cc08dc6b2a37988d6202609f84215d705b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_09_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 55758,
+      "sha256": "e209255588a14ca690c58cb2b1f44fcdf02a10a93697d9dceb0cff4f45a357f5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_10_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 95385,
+      "sha256": "f0649b48e55d7cbc563b8a9b03d9a401546b175f99895e3075be3db084e33d3f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_10_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 89764,
+      "sha256": "72f3fb5599c8cbac6936033bfc8ab1af83658c30d24e58b399bdce5453535e67"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_11_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 94672,
+      "sha256": "223155faee037093195fdbc791191b7a606e4d2d6ce8f6f8eafaef08717977d1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_11_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 84807,
+      "sha256": "8c3ef3256a9d87d6401b561ac1c74a18148a9d26644327181d8ea4f7c0a5ca2d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_12_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74273,
+      "sha256": "bc3224bf59537b9d76090f249dc6de6f6e61f12022664cf96596dd5fbf74bb2f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_12_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71998,
+      "sha256": "d9b7db239791203a5667b73ba84a18613260e1fc771f90288f61447fbcea2ad7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_13_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69135,
+      "sha256": "ab00d422c615c0b6a1f81fc2e31472fa13f980f84d6c66cd6eca79636cc63a79"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_13_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70243,
+      "sha256": "7f0f7bb965222e97db15efb676ce7289066fed73e67fb3961f47d41e6a653bd3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_14_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 52331,
+      "sha256": "7f300c0e5ccb4a5ad158fede390970f843c8e7457ae4f47884b079a78f277373"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_14_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 52040,
+      "sha256": "e5ec48da0bdad86551c3ca3054d28e3ab641ec46181022a4fd30653563f51d28"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_15_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 81184,
+      "sha256": "ed568b829e9614fdf7c91a9e231712685554d70d676cf694f3cd6ac2c1ce2769"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_15_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 80359,
+      "sha256": "3b92a5c34557e644739c17e5dd4a89a4c07ffb9272e32d852aa61d42bc59a8bd"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_16_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69320,
+      "sha256": "66f3b7024fd587d0463af6525a89863f0f52be750f13c8a36b24125a41cd8ec6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_16_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69410,
+      "sha256": "1caca0dd3cd09d615af542c09168a7e224dc6cf6b7df6c3b49cb89c11499344a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_17_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78050,
+      "sha256": "b5da6c4d1a3b910ce20f138200bd2212070f913d3e34c9201a64116a2f99fdc6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_17_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74552,
+      "sha256": "63d7b8b1369f87a9c4eecfeb561fdfe5037231a2d232f053044444bcf3b7bdb4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_18_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72840,
+      "sha256": "25bd7ecfd54c2903e2d724f223c4bd998e7f080f1b4d89ea770ece9c99093215"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_18_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 66282,
+      "sha256": "7bf8b6b9c4fafd742945b2ef64d4b1b15de638d6551b7035dcaca193b57abfed"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_19_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 68807,
+      "sha256": "7aecd941372391fce01eed2c96ff25ff7b705b1c8cefea1a4f16bc66c53abcfe"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_19_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 65583,
+      "sha256": "007ea6392a9653d71d785e4c8a79389a9ca7f3a69a452884f6c7604112960fdf"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_20_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 63157,
+      "sha256": "ae3d5113c495b174dc3a864fb0dd6fff8ce661bac139e55a3464ebc8dbb0e522"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_exact-eigs_20260910_091635/figures/mode_20_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74608,
+      "sha256": "346ae320c521889e38fba9841201d17b845fa3930aff9f0b1f820552927947d5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/campbell_modal_reduced.npz",
+      "fixture_set": "other",
+      "bytes": 8443,
+      "sha256": "6bf787130412f617d9514952d95ab8527ce39fb117b0dd5d26428500155e8a6d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/campbell_rpm.csv",
+      "fixture_set": "other",
+      "bytes": 11271,
+      "sha256": "9afccc7e9a7cd6a8a7367a33d90ed14b0aa37aa0e67883b2cb02aee22a426b00"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/campbell_diagram.png",
+      "fixture_set": "other",
+      "bytes": 184717,
+      "sha256": "a83aae2a323f54761a054b158dc8fb6dfda997233a3d46b75d835466d5ad982f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/fem_mesh_connections.png",
+      "fixture_set": "other",
+      "bytes": 336956,
+      "sha256": "6abf5a6c2cb32cfdb24228f7821e74d6817a987158edb31179e7df754031b0bb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_01_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70701,
+      "sha256": "87a996163641e3e4a9f59f2157f4c475ea80756c33d175ac2282824fc23562ba"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_01_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71232,
+      "sha256": "1023fde068a949d65f9da54f998d940ee363b82f55cb34cc24fd59a4afc63384"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_02_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74554,
+      "sha256": "05b3435ac1dd6de78e13a556789af7ae9638ffb9a93371b5a569f1e8e147cbc6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_02_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69930,
+      "sha256": "0dc7569675c3c5526a1c6c7cd3c658a6846d895dc20f439236706475ac41195c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_03_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70884,
+      "sha256": "246f877f9a461cae2ba4c821234188538277baf40cf856936485cf4054f7bc98"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_03_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 71036,
+      "sha256": "37bed3476da12b8293855c7e36bf914d240dd0c1da8b22859ce695a62ad8bdbe"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_04_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 58179,
+      "sha256": "ad4feff00dfd6024510c5928b3e81629d0e64b2e6c5db85f053cec811dc9a33a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_04_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 57105,
+      "sha256": "52efe0501c113b5cf8bf13e6c386d2379017dee5ab98001fa9c1d8bee1b41894"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_05_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 61106,
+      "sha256": "ee18c78501b7e38e1d6072e06b8d5109d596eea78e9dd0b0d23b81d592ec8632"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_05_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 58363,
+      "sha256": "f4aa35c4f31dc42102002d5cd8f764f1e500dc16a1879dd605e5e6751bb0e750"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_06_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69572,
+      "sha256": "f7a62702a137e1d034a01fec4dc23bc5c56909b89c450f38b6a0b7b97d0664b3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_06_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 70337,
+      "sha256": "198ba6f051d8476b4bcaef6197df990b7ccee1d75fa72c6b57cfdb9ace8e9df9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_07_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 59926,
+      "sha256": "80ac14c1f0206eead915c127bde6aa37b0ce74fd999053843343d8e2ba0e8dcb"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_07_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 66523,
+      "sha256": "e5dc2c961f71139293f8130f3fee20357e5918c1f22055ea7cb70cf3c24521f6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_08_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 44443,
+      "sha256": "24b296d24526e5d4b5b72cfb09d07252b43b11147bccb3b11236396c64855822"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_08_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 43775,
+      "sha256": "5f2dd75a0bed78dacbeef013a5ff95740cb15507472472263de70e7ea2355030"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_09_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 56279,
+      "sha256": "f453c8a5cce6e044d33c474db3c822cc08dc6b2a37988d6202609f84215d705b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_09_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 55949,
+      "sha256": "4f2949de23a52cd76f93bfaa5ab7acc111cb096ba31bc2922852bf978685e43b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_10_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 94105,
+      "sha256": "c8b624a4104277852bd301eab1976aefeeb23021253697137ba035ca9cfa6a9c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_10_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 87210,
+      "sha256": "f0adbc0e00d01aeff0ec679832b2dd9919993acd4ba963d67657ec64bcee8c77"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_11_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 95465,
+      "sha256": "7447f4b2c10feae8ebb381f6735ad1ba1bb17c72d8d7e43657042315b4ab6b1f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_11_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 87048,
+      "sha256": "b202f2ed7fbabbda0f91ceef93629956228aa6c3bb9aaf67a3a2814f2bd80b4c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_12_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 68898,
+      "sha256": "d7e5d4a597bcc9fbcbd2837c1cb4ec9f855ca4b43980f2888a92e655ac725f45"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_12_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69819,
+      "sha256": "1185ef51f0fa2b9320f84c1b8629d2076a53c6881dc22547bdb5ec65e3582de6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_13_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 74524,
+      "sha256": "62b9c6540795775a64deea58851093e582440cc74ee86ec45548793cac1e9363"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_13_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 72393,
+      "sha256": "9f0058114817b9ff8353e6edb05414a76a66b23d3d33027aa668d6ff5160ca89"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_14_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 52331,
+      "sha256": "7f300c0e5ccb4a5ad158fede390970f843c8e7457ae4f47884b079a78f277373"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_14_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 51744,
+      "sha256": "12ae3de7f1ce3753b081060e93a16eaaac96999bb15f0535678e92e351208ed9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_15_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 75989,
+      "sha256": "4276e9f55ef294445f7127143e1cab68952386406a99d51df7b11da6fbf321d9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_15_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 78063,
+      "sha256": "3640a41388b87e3a8b90a1a041ec89a67468b3d2febc800a41b5d912c921f535"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_16_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 73201,
+      "sha256": "f916d4fac1b705181c6746fadd78fa5bd946cf30309e4f3924adea533670f0d4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_16_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 73585,
+      "sha256": "6f321157e9ebcdb29a977fabf15db33d7a6deb9461d7c567f622edc6ec45a4ec"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_17_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 81191,
+      "sha256": "e1db760c2a2d2a11aa77ff1f66e136835ed35cd4e0242eb727e7539fa87e0aca"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_17_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 80532,
+      "sha256": "00b12eef8137cf555c5e0c0e414751f3638ecf913a20f378a6eac97e700e5d7e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_18_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69697,
+      "sha256": "5e66e87047593a3341b7479b6f3c4939d9bfb7ccd879a0921b61a7c749bee2e4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_18_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69185,
+      "sha256": "b3a8e3eed048fe45d94a9b89bd0c41c8ebc62c0251de6892d4e019b0b2b7250d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_19_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 63116,
+      "sha256": "e63a0711214b7ed26da7f06532811f8ecb06c7df5d14b42109b61450c4e5752e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_19_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 66408,
+      "sha256": "77245b41b3369ff0c0a5a957e1603063bf8c9ffb3614141133f47142b8058043"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_20_000000rpm.png",
+      "fixture_set": "other",
+      "bytes": 69065,
+      "sha256": "670dd5d3e94ff50f0f5dc3df6920198d56e77f32cf4c3389341794778aebf574"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_campbell_modal-reduced_20260908_142524/figures/mode_20_100000rpm.png",
+      "fixture_set": "other",
+      "bytes": 106936,
+      "sha256": "d0b2060ddeed9997f19d8fe44e3c449aa33b408bd155f6c7c72b740effb2d585"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/fem_mesh_rbe2.png",
+      "fixture_set": "other",
+      "bytes": 340654,
+      "sha256": "03fa56f5cb0afa21b4c38af8c5f7a3d11f5329fc33aac943142b74c45f492279"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_01.png",
+      "fixture_set": "other",
+      "bytes": 69671,
+      "sha256": "00bd9be1f8ad7267f0cc9a9dbda2f8ee36f4dc34989bdc3c01430cacf06d0c88"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_02.png",
+      "fixture_set": "other",
+      "bytes": 74609,
+      "sha256": "35963ac60de3657d9779dfb49591bfd17cb4ae48b7a0a91f9d7f565f9cfa3afc"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_03.png",
+      "fixture_set": "other",
+      "bytes": 72169,
+      "sha256": "708c53d965052f2ff453550ccf5c4246ca274d7b20ec83599382120ee2329558"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_04.png",
+      "fixture_set": "other",
+      "bytes": 58802,
+      "sha256": "2d01913f6d0d40432a20c18b89da0fc605d5aacf5b1c1595c610def197662689"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_05.png",
+      "fixture_set": "other",
+      "bytes": 62981,
+      "sha256": "378f4247b35af8ae7c04f51baa0cc56585ddf52e52f1135822d8feaf8037e51d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_06.png",
+      "fixture_set": "other",
+      "bytes": 72935,
+      "sha256": "8cb7705bb09d1ea027bfb0a874f8926fbe37ec74f18c767a8f392cca7382ee88"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_07.png",
+      "fixture_set": "other",
+      "bytes": 71142,
+      "sha256": "ae5d8ccfd21f941b9332e8b7ad677ae10ed0bc5ea5c39e5b2acb96c5ec0861a7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_08.png",
+      "fixture_set": "other",
+      "bytes": 66461,
+      "sha256": "1fab96d833928b9b2b0342dd65e6d5463b9056814ba358ab31664ea17a451904"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_09.png",
+      "fixture_set": "other",
+      "bytes": 46471,
+      "sha256": "800591afc38d0a308e5c44533eb9f5a4aa350384d597125a841532e2bc8d06b5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_10.png",
+      "fixture_set": "other",
+      "bytes": 88609,
+      "sha256": "268e869f63b4cc213335d6aac8c8189f8b4aa5bd1c2e1ae61e364b695bfebb83"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_11.png",
+      "fixture_set": "other",
+      "bytes": 89934,
+      "sha256": "c9db8a6a8d66c17082dd75d0ccab77f37117d9bc8338bb449b107cd32a528b2a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_12.png",
+      "fixture_set": "other",
+      "bytes": 73824,
+      "sha256": "b3311db32fb4da9578a9006ef3def8efa478c90cbe6936e9842164196abe8988"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_13.png",
+      "fixture_set": "other",
+      "bytes": 76475,
+      "sha256": "c3585d94d77cd2fbd3a6bbe91029068b775d6e9dfdcb86d552a683576a9b7c71"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_14.png",
+      "fixture_set": "other",
+      "bytes": 54179,
+      "sha256": "c32386660a532885331215877181c7f1a255c9c915c4b0062974c57b70a82b92"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_15.png",
+      "fixture_set": "other",
+      "bytes": 75704,
+      "sha256": "a52c7889ad7919f3f45ddde8751f63754b56d755c25cb2126a3d556328fad41b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_16.png",
+      "fixture_set": "other",
+      "bytes": 76148,
+      "sha256": "06b41a51005c4054e21db4390ff379649a7768f29868074fce0808edafc16091"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_17.png",
+      "fixture_set": "other",
+      "bytes": 69751,
+      "sha256": "1f0faa0ddd55a2b6d57b01fc751d086130fca93f4a3a3fb1e61b48de6d058c1c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_18.png",
+      "fixture_set": "other",
+      "bytes": 84176,
+      "sha256": "ff33f4ff654441779263c707c3fc9bc866fcfc6b0d4c5e6e7af7428f8f1f1231"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_19.png",
+      "fixture_set": "other",
+      "bytes": 62976,
+      "sha256": "cf44a8228a8671b7423a26a2e7653e85ba0a14c8ae3f0221f52a1f66e0a19de8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/figures/mode_20.png",
+      "fixture_set": "other",
+      "bytes": 72149,
+      "sha256": "8b9ae16dea5c2a1648512962303ddf5b3cd11f0af5143b377838d80f30ead9e3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/modal_0rpm.json",
+      "fixture_set": "other",
+      "bytes": 271,
+      "sha256": "cd80f3ea1dcd73de97550cbc8bf89cf00186a6a28c7058b5667fe1ff25ee95f3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/modal_0rpm.npz",
+      "fixture_set": "other",
+      "bytes": 16146796,
+      "sha256": "ff68b276ab4efbdafdbb8d6ba3260f10647b2aee0e0928207debad90fd5cfb77"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe2_outer_modal_0rpm_20260910_113314/modal_frequencies_hz.csv",
+      "fixture_set": "other",
+      "bytes": 1039,
+      "sha256": "0afba2d31e10a0196a3fab784d17da8bec930b428f16be4243438664ec53dccf"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/fem_mesh_rbe3.png",
+      "fixture_set": "other",
+      "bytes": 340749,
+      "sha256": "b56fd53d5fbb728d6def8944a9343f8af719b67de9ed147384a48520763c83b6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_01.png",
+      "fixture_set": "other",
+      "bytes": 60167,
+      "sha256": "2603a33fa0fe82300ce7d776f9ca98c04d9971721d3582029993613138ec460b"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_02.png",
+      "fixture_set": "other",
+      "bytes": 76205,
+      "sha256": "c07d98b4c147580791e523059c7eb6b0e40fd0356f8a9b1fa325c63b2b3e58b5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_03.png",
+      "fixture_set": "other",
+      "bytes": 79977,
+      "sha256": "9bfe55fece1907fb73bb79ddb014c688e90b431a0a5379bf73319f513d0855db"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_04.png",
+      "fixture_set": "other",
+      "bytes": 62107,
+      "sha256": "9539a47e80a1febbe7146265fe2d744755c0993b03e44ca19bb94fca5ba236d5"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_05.png",
+      "fixture_set": "other",
+      "bytes": 77333,
+      "sha256": "ccc2414772055c0e4e0e187f77d079f770992c2f8f60a2c7fce4a6c4cf7edaa4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_06.png",
+      "fixture_set": "other",
+      "bytes": 80132,
+      "sha256": "9ee4793e6d8994e3d44d351e66862c8f72e5af4cb9c5b4753ff0bccc8304374e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_07.png",
+      "fixture_set": "other",
+      "bytes": 60176,
+      "sha256": "23560f547ed688f553850a07ce0995738844ad3d1390782ff2269fad18000721"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_08.png",
+      "fixture_set": "other",
+      "bytes": 62453,
+      "sha256": "e0ceec708db7111aac9a2d9e72739ce106a587aa427766938c795551b75a226a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_09.png",
+      "fixture_set": "other",
+      "bytes": 64151,
+      "sha256": "ad5d8984ea684a3f485e870b125080c359cb6d18446aeb186ca98734316b4c0c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_10.png",
+      "fixture_set": "other",
+      "bytes": 127011,
+      "sha256": "ef989c25a6910c1d2650facc98f4ff7f801fa41ffd49bdf4bebef98b3e86c3d0"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_11.png",
+      "fixture_set": "other",
+      "bytes": 135348,
+      "sha256": "a5b389bfb5abc1265dd16c4f61db83db6f649e9152a8f1f6aff5afc0dd0b9bc7"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_12.png",
+      "fixture_set": "other",
+      "bytes": 100819,
+      "sha256": "3927028caa6c003a4176084084b33ba018a30e17c164be9820b55e05961f66be"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_13.png",
+      "fixture_set": "other",
+      "bytes": 105869,
+      "sha256": "269dc4d0b630b7cd2bf1c4ce726e78e4a81fec6c7aaeb775592fa6064938473a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_14.png",
+      "fixture_set": "other",
+      "bytes": 92946,
+      "sha256": "756d1c142c12a3d641753bc832d305f1fa4b6997291aab0496a5d2999943bd0a"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_15.png",
+      "fixture_set": "other",
+      "bytes": 53822,
+      "sha256": "448b56953b838cc1397cc07adb2c52a799442d6eeeed87707a2242dece89179d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_16.png",
+      "fixture_set": "other",
+      "bytes": 82708,
+      "sha256": "9541a6b91f37e5275a50511aa08aa182f472119743f0fa0a94ae6a469cf2e4e1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_17.png",
+      "fixture_set": "other",
+      "bytes": 80247,
+      "sha256": "2fa920dea4681a77b0d3aaa31d5e1e5814d973619cd1aaf6c148f55313fd2b6c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_18.png",
+      "fixture_set": "other",
+      "bytes": 76024,
+      "sha256": "906ee9e71429b79fd5f5b9d65a4206300e17245ad33516d80ff9cecfc5b69e5e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_19.png",
+      "fixture_set": "other",
+      "bytes": 64514,
+      "sha256": "5fc17a195dc85fda60cbbca1bd7be52f6dd19f4111cee3bd39ccdc4402faba3c"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/figures/mode_20.png",
+      "fixture_set": "other",
+      "bytes": 70228,
+      "sha256": "1c7ed653e29824f553785d4101c6d5b0d19526d20c509c45056d236a73f04559"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/modal_0rpm.json",
+      "fixture_set": "other",
+      "bytes": 271,
+      "sha256": "cd80f3ea1dcd73de97550cbc8bf89cf00186a6a28c7058b5667fe1ff25ee95f3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/modal_0rpm.npz",
+      "fixture_set": "other",
+      "bytes": 16048674,
+      "sha256": "fdbe101d624e150dfbbfe4da690fe64a38947aaff43a86a4b3ba8ae3f4960cc4"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_103557/modal_frequencies_hz.csv",
+      "fixture_set": "other",
+      "bytes": 1039,
+      "sha256": "20584a66174b5fdf74a64d667288d2a3ee9666eae7019634e031101546b28bc2"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/fem_mesh_rbe3.png",
+      "fixture_set": "other",
+      "bytes": 340749,
+      "sha256": "b56fd53d5fbb728d6def8944a9343f8af719b67de9ed147384a48520763c83b6"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_01.png",
+      "fixture_set": "other",
+      "bytes": 59377,
+      "sha256": "0c15872829264e887d8a62db4ec38b46fcf78f01d23df66ef0f385549a78cb18"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_02.png",
+      "fixture_set": "other",
+      "bytes": 73775,
+      "sha256": "80dce98a588ceded40525479ccea4525de0abc0f7455918cd291fe4cb5851b06"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_03.png",
+      "fixture_set": "other",
+      "bytes": 82174,
+      "sha256": "e94c07673bcf1779ad2ac8285d329073ceda0d0633f965ce5cb751c3def063d1"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_04.png",
+      "fixture_set": "other",
+      "bytes": 61745,
+      "sha256": "ca90459b5e70dd7170f9eae783c4765fb6f2b0197e44b127b2bd090b08255d2f"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_05.png",
+      "fixture_set": "other",
+      "bytes": 87050,
+      "sha256": "aa419983fe9666917d8d74baa465ccbfc4ac614d97bec8fb945f64a30fcab742"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_06.png",
+      "fixture_set": "other",
+      "bytes": 85004,
+      "sha256": "456a5a09c6e6e7e02640d76f7b7dad2627d3649c99f756c3acef8d5ac1a16e54"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_07.png",
+      "fixture_set": "other",
+      "bytes": 59901,
+      "sha256": "4c3de935ce511c17263b454af676483d80a66c43b632cde640df56f7dfe4412d"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_08.png",
+      "fixture_set": "other",
+      "bytes": 63289,
+      "sha256": "2682e0c819004dbdc2441e631577f6e6e3bc016d4fd746b8f946dc1a2423982e"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_09.png",
+      "fixture_set": "other",
+      "bytes": 65319,
+      "sha256": "234e2961844f1176b8ba230f223755ad9c3ec64eaaaa98898bf67e696f9d29a9"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_10.png",
+      "fixture_set": "other",
+      "bytes": 135763,
+      "sha256": "a04c0b487282da11bdb329449d7840a0237e9d5f0409074965edf0c779f175fe"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_11.png",
+      "fixture_set": "other",
+      "bytes": 134951,
+      "sha256": "a7888f88e99be70d94c2ed07cc2ef24e3915967f31a1a8ea892bed47077e1278"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_12.png",
+      "fixture_set": "other",
+      "bytes": 100530,
+      "sha256": "3be3acde85e8a832244d3ad62852ee396edb63fd6d71901a878c59787c398028"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_13.png",
+      "fixture_set": "other",
+      "bytes": 104887,
+      "sha256": "1973f361c56734e8014cd2fb4a91baee56e5bb7c30155b3de293ef7b6f630ece"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_14.png",
+      "fixture_set": "other",
+      "bytes": 93145,
+      "sha256": "d0315711800f51a35c05fb83ae555d4bd8a87735dbc9adc332be9daa3ced69b3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_15.png",
+      "fixture_set": "other",
+      "bytes": 53713,
+      "sha256": "0501045e6816ecb791b14fab814e670ed6332b8583e811f14cef6796e8b602d8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_16.png",
+      "fixture_set": "other",
+      "bytes": 83124,
+      "sha256": "4b5fecff4a9b44f9f353ac857816606b0dbd1cfb86a9c88b78ef4a0ec35b1f72"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_17.png",
+      "fixture_set": "other",
+      "bytes": 80349,
+      "sha256": "c1d2af1ae2a114f41d971ec7a42d417e476a99f0f104c58587c66e9238d94cee"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_18.png",
+      "fixture_set": "other",
+      "bytes": 75966,
+      "sha256": "5336aade3c1a2fdfa1e97f561e2bf420381ba6e971cd8afacc912a87552bb6f8"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_19.png",
+      "fixture_set": "other",
+      "bytes": 63257,
+      "sha256": "9975164d7ac45f793657afc2e0d1a163a2be44b7a911ccc4e70b5e1386922c05"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/figures/mode_20.png",
+      "fixture_set": "other",
+      "bytes": 73281,
+      "sha256": "3ac2b90e6604549c6b30779c00dc6727b5411cc3eefc11cd118d4e0e8cc819f3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/modal_0rpm.json",
+      "fixture_set": "other",
+      "bytes": 271,
+      "sha256": "cd80f3ea1dcd73de97550cbc8bf89cf00186a6a28c7058b5667fe1ff25ee95f3"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/modal_0rpm.npz",
+      "fixture_set": "other",
+      "bytes": 16048360,
+      "sha256": "d0d4809ce9cb52cd400dff5ff3195e42b601a20b054942aa691e93aa153bb498"
+    },
+    {
+      "path": "examples/analysis/results/Nelson_rbe3_modal_0rpm_20260910_112111/modal_frequencies_hz.csv",
+      "fixture_set": "other",
+      "bytes": 1039,
+      "sha256": "b787cc1ac484a80980be812821eac760037708414a19c14c88beb8f42896580a"
+    },
+    {
+      "path": "examples/ansys/Anello.cdb",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 152571,
+      "sha256": "ff1ca0479413da2dbdda9d049dfa2940b69dd037ad2d8b50ccf0ee317ad02bdf"
+    },
+    {
+      "path": "examples/ansys/Jeffcott.cdb",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1272647,
+      "sha256": "163b218e288bb6b2179ce275239e681658852014a1cec4cab1c93788334a8da7"
+    },
+    {
+      "path": "examples/ansys/Jeffcott_Campbell.inp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 2501,
+      "sha256": "1160b00d5777b14b573d4338a6e7cf5661bc4c370605dcb8b8548474cf65ffe9"
+    },
+    {
+      "path": "examples/ansys/results/.matplotlib/fontlist-v3.11.0.json",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 283361,
+      "sha256": "71eb0604c530df0c2111982b6249e0734ba2f4be6549ab5ba54538e321a6c6bf"
+    },
+    {
+      "path": "examples/ansys/results/Jeffcott_ansys/Jeffcott_Campbell_frequencies.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 41574,
+      "sha256": "66c60f97c21da7fdf62f1891155aad5152374a32b77f4d456ea243ce283e3414"
+    },
+    {
+      "path": "examples/ansys/results/Jeffcott_campbell_comparison_0_600Hz.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 225292,
+      "sha256": "be531689b8e5dd03378e41a9c6c6e8e324a4e6c29fa0793074868b0d86fefcc7"
+    },
+    {
+      "path": "examples/ansys/results/Jeffcott_pypolifemo/Jeffcott_pypolifemo_campbell.json",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 326,
+      "sha256": "888795c6b21278d62f9db6b69a091b43c83f973a677cf703efb5bc77b27fadd3"
+    },
+    {
+      "path": "examples/ansys/results/Jeffcott_pypolifemo/Jeffcott_pypolifemo_campbell.npz",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 120323,
+      "sha256": "7c4a7bc6ad46e21655aaa36b01b0fdf0aa552390862b428da41abeebbb1ca746"
+    },
+    {
+      "path": "examples/ansys/results/Jeffcott_pypolifemo/Jeffcott_pypolifemo_frequencies.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 95258,
+      "sha256": "7a36aefaa3e3c63d6d3548fbb63d5e3621f292fcb7ac25b2eed6d0013c8a19fd"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/BuildThinringCampbell.asv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 1407,
+      "sha256": "3c91ac1d007353b8d7f325f80543a483b5a65486453c6f2a6c28cb8a257cbd7c"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_Campbell.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 92646,
+      "sha256": "5d4cf9213bec1f1fb7cfa959cffdf2d846e0f0d363ad426080e6f5bfabb267bf"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_Campbell_frequencies_by_speed.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 10913,
+      "sha256": "29c93754e8ef01f1853ede3a5b6adfd08aae3f14fcd3c231d4b9992d5b023847"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_Campbell_v0.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 80422,
+      "sha256": "e038ba2d52ec81a3d4bcca64e91f5964d4fe07bd74b45e3385219386eff1565d"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n2_rotating_frame.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 85883,
+      "sha256": "d8c50a294d62606fc1af8e09148a0bcba352d601de48d9bcc15735ea9be5aaaa"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n2_rotating_frame_analytical_sorted.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 86966,
+      "sha256": "8de7ad9d382a277adfa35e9295d660660ca2aaae13f9ffaa07b0c33c66e5821f"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n2_rotating_frame_analytical_sorted_analytical_assignment.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 788,
+      "sha256": "716822bdb365b58e7b0db8d0ab470148f72e3d45badaa2519b76205eda7d114d"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n2_rotating_frame_slope_tracked.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 88817,
+      "sha256": "09779c3953aff9e7f3216ceea6616346185ca3e278dc90587db7965238dd99fa"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n2_rotating_frame_slope_tracked_slope_tracking.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 788,
+      "sha256": "15a34a272781ed5c26ad80135da17bc8c6a3c58d618d0d4dd4df02540d8638dc"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n2_rotating_frame_slope_tracking.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 788,
+      "sha256": "15a34a272781ed5c26ad80135da17bc8c6a3c58d618d0d4dd4df02540d8638dc"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n3_rotating_frame.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 97620,
+      "sha256": "85a77e0d86e0a66d279a55e798c98a9f3f3b06df2d205cc7f85fb27675ea6bdc"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n3_rotating_frame_analytical_sorted.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 100519,
+      "sha256": "4c4da56dac0da72aa47cb483b8e77c1ab122638113d4ea6c821aed5150c1c6c7"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n3_rotating_frame_analytical_sorted_analytical_assignment.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 832,
+      "sha256": "3581cefb35d18b22881c3c1d73098472c9d6dc94d94033b208938e11596ee0a2"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n3_rotating_frame_slope_tracked.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 100459,
+      "sha256": "d23e0b527a6d990fb3153372713239590ac9d58faf8e417f680a4cd1924669cb"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n3_rotating_frame_slope_tracked_slope_tracking.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 809,
+      "sha256": "89fa94b748f3df0ca005fbc37ff0578e81fde0423b8a8e6a566cb5da5f8535c9"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n4_rotating_frame.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 92312,
+      "sha256": "fc071e108aa30f0e0d5fbf7c44e103619b1d7e7a91cd2bef36e54efccdda20fd"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n4_rotating_frame_analytical_sorted.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 95963,
+      "sha256": "048e2fee8458786eddc0f4928085b1264557eea1357eb8882019bf176354a9b8"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n4_rotating_frame_analytical_sorted_analytical_assignment.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 836,
+      "sha256": "acae1967260e6f6638a6234b5b19819befb8390a857d6d9cb9707e6b625e0e29"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n4_rotating_frame_slope_tracked.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 96132,
+      "sha256": "0b2ffedcda0304f0695b780fa8fdec1e66e1f4715ac213a7147d8165080d066d"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_InPlane_n4_rotating_frame_slope_tracked_slope_tracking.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 828,
+      "sha256": "b314cdffe9e732b0cbbe124dfa3a43460b02ad50c577b6aefa62077205558cd1"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_NL_Campbell_frequencies.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 70126,
+      "sha256": "1b329392755212e009f473fe231047c864d6de9cf7718137ca0a63c04ef5c084"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_NL_Campbell_frequencies_v0.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 70126,
+      "sha256": "77a8f78cb8cc7318c090b289d0f45f9a17ca7592231c4160fb3c024a4ca9cf1f"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_NL_Campbell_frequencies_v1.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 70126,
+      "sha256": "c0a5084afb291e02d7b14897b3bf03a3b8020bff2e04dc29a141a478f6ac9693"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m2_rotating_frame.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 87080,
+      "sha256": "4a27c7f33a01ee0a7fd989308cd0ce7aefa4bdbb501dbb7b968d949dd204add6"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m2_rotating_frame_analytical_sorted.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 93542,
+      "sha256": "ba42fc819f9ddbbb8e7f0386f899ee746d0bd9197036309226b7a76bfc8dbf22"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m2_rotating_frame_analytical_sorted_analytical_assignment.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 744,
+      "sha256": "6a27d842d9c6f3b66d1df6405dcb5629df899d06549674b9cb901d5ad57d7908"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m2_rotating_frame_slope_tracked.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 85294,
+      "sha256": "b06bf617b48ff87a5d8863a95b6e031077111b1eb28c292dbc47b2f2e2635059"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m2_rotating_frame_slope_tracked_slope_tracking.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 764,
+      "sha256": "db47988d31f26ae5aa4cd3ea7c34e7ef0f20ebe400b6e55d5b0ae0b90b9ed4fc"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m3_rotating_frame.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 73137,
+      "sha256": "6c229753e5387006be3b3e78c323a749fc6ef849e5734b41e88c5ebfa050156a"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m3_rotating_frame_analytical_sorted.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 79151,
+      "sha256": "c279ed7ea53d56818d1fe133e268dc53d97e3a937794f4bef82625e1e5e7b33c"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m3_rotating_frame_analytical_sorted_analytical_assignment.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 828,
+      "sha256": "4ec15b466c0e5491b481f2f5f96315db4d74e5c63049bbb071dbd45b63d000b2"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m3_rotating_frame_slope_tracked.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 73899,
+      "sha256": "6a2505d58386de7fed4c1e3f860275d5b06b89811f8e5b302c6e8bd0ad555573"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_ansys/Thinring_OutOfPlane_m3_rotating_frame_slope_tracked_slope_tracking.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 810,
+      "sha256": "377d54aacb39d4c049cff98144a7f23bfae3d6dbf064117701216cf5cca93712"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/intermediate_static_check/deformed_displacement_magnitude.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 78795,
+      "sha256": "0667e2f696749f0cb46814f2aeaabb0e2b3dc7d49226e750850724da072ace6c"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/intermediate_static_check/deformed_von_mises.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 68571,
+      "sha256": "2cf51800d21354791b53b0ea16da3a148541087a50e204fbd93eafa073b294a1"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/Thinring_pypolifemo_NL_Campbell.json",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 283,
+      "sha256": "68ad5a2f1e0a241db4cd2120df236d42b393950bf1c5c5cc984bef22fed4b019"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/Thinring_pypolifemo_NL_Campbell.npz",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 1456640,
+      "sha256": "bccb1724ad94268284c387460e4696483935b81731aaaa473215ce49806314a2"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/Thinring_pypolifemo_NL_Campbell_frequencies.csv",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 187909,
+      "sha256": "801f705f3ce4239a19535f61032cdd828a92ad72a5506e3bae759186a6304da6"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/Thinring_pypolifemo_NL_Campbell_matrices.npz",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 2048242,
+      "sha256": "48a37b67ecb3d2b14e880d240c572e5d27a8749db1fc3b667c5130e5c47c2879"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_001.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 63971,
+      "sha256": "9bc0518557162f5396314f26ab2027e520eaddef24fb213462bdb41868659a55"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_002.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 64475,
+      "sha256": "b2dd7acd0ae0afbed77e8dc57c614826d0234601d9a8db1019a63cf9314b2348"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_003.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 79164,
+      "sha256": "6c96f75bc6b870c9b760f63abefb934685e3cb245574f3302ab20054b5082ba9"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_004.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 57227,
+      "sha256": "a52533ace52662b28cde628ea4a0b9bacaa6fb902fe612ed508f0d1af74fd79b"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_005.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 69213,
+      "sha256": "cb175d47bd51f24375c8b6e2d01a439936c2fac638fc45f11ffbf7be20092df5"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_006.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 74148,
+      "sha256": "7e184a10b9ef5d5b1e95c0d35c58224ce9914a6ebfe23ea4e701c5e7be59f5d8"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_007.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 74260,
+      "sha256": "13859cd8ba42956bff963c06b7554dc6b8f5d4cd74f5534aa959e684d715a8f3"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_008.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 76937,
+      "sha256": "1dd2f821ab3715d19dea864793d342a0f986a89a0ebc27f65fda5aec9c1c4c0c"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_009.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 102607,
+      "sha256": "0b2ef9ae340bd903fee23b378471959285e2458b4a08d9f3d7e1452e94bcce7b"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_010.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 101214,
+      "sha256": "85e08b852b8cb24c9d55746536732e309078725b29d05e0a88e1936cc4560c9e"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_011.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 82540,
+      "sha256": "ba21f02c0309155e406bec9b8a121ae38a511a804114e5e492a8a9a842a9a7a9"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_012.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 84449,
+      "sha256": "f72139cecfe53ed0aa3bb319dee5f14285238bb8ac8c38acf0b1c140f9d2eaf3"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_013.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 77626,
+      "sha256": "3de678c759eee710dd04977a2190feacdce47a4001706ad61ea776e99646cb75"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_014.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 82192,
+      "sha256": "ad4f6735a8e9067e21e53e6ca16ececc2e1ae92bb8814bbff76f978f789fcfa7"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_015.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 97346,
+      "sha256": "6113d7fa9d3ab949b5c4b5ab613fc846be7d860fd1ad683c747ac8ab950f1b7b"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_016.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 96706,
+      "sha256": "467de0251584072331c4226197da3abb30ab64a58bace771c618ea450c78f3e7"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_017.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 122784,
+      "sha256": "681f7f9a6fbdd8552af8209c9574c105a75f7be4714423560ee60bc3d795ddef"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_018.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 122573,
+      "sha256": "68fccb06122f15748edc828fe88c4266b0d2b6cbec995654d994fa6df8415a2e"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_019.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 107162,
+      "sha256": "fb255aeaafa41dabd33f7b3381174ef181bb1aa5e1a02df3d56f2973143377c6"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_020.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 107169,
+      "sha256": "2cca4667e197c4d037abcbff5fb79fcb3c9fd2dd8fb1ab572547ff306e0f5dde"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_021.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 130312,
+      "sha256": "79814f50e0111c616795e5384b98ed4c1249f30eac52ab52f9174b61ea60602f"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_022.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 125220,
+      "sha256": "544198bbbf78b6895c037251f0e01b5197663f072fddfc621414363696337942"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_023.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 113263,
+      "sha256": "d086e46915dc6d8f48090fbe6e211f33bfe0076e81e6b20dd6af39f3f56c51ed"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_024.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 113716,
+      "sha256": "15d9c5e26fc42604c91ce06b217e4304a9964cf15560af10d91ea366347282d2"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_025.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 127152,
+      "sha256": "9992b8eaf546e3ec3932ce7feb57ee506ad2facd500e686a5fba7455883308a1"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_026.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 126513,
+      "sha256": "5195071d65093f2d646ab8df6a877ef71021320ed36babfba7b5c05813a2c7d8"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_027.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 131749,
+      "sha256": "f15d2265200199bc8da32db57b2dcb8fe2665039e39d7d53c43908cc3d0d3eb5"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_028.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 131516,
+      "sha256": "1d3c1b7e7038385eb74f8f5502dd71f8437bc6dd8a3281ccaf894c66a17a6109"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_029.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 124818,
+      "sha256": "852c4d1e3ce37560e605551aff019eab875340ac3c335098cc99b10b2b12662b"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_030.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 127015,
+      "sha256": "5ac6e6cd6371b7d68488b899c48d59edca2d0cdfc80b50f4b68692ef77f4008a"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_031.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 132501,
+      "sha256": "cf359850946afe82d11ec372893958041a800b81b5ef338ecd8d781c585ad69f"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_032.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 136517,
+      "sha256": "cbb9b721223705d81d7b743c9fac3a4d8cb27fdabb35058923c8065f10015f3b"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_033.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 131669,
+      "sha256": "71f22041196f2d7e1b4f568f10e5191f1fe17ad25a76967c871cb30e655c7c57"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_034.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 130678,
+      "sha256": "6a42d3babee838160ee4932aeea839b13be46857a569c4a9acfa5621aa57da69"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_035.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 134403,
+      "sha256": "bc092e92a973856652c4a6d974841232e5f75e6b86919423d7dfd76ee5b77e0d"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_036.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 134119,
+      "sha256": "ecd4c4ded5c31acdcb8af2510ae165a16b76dd7697a7839385f3dabc849d564d"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_037.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 134542,
+      "sha256": "f66438b86c4b9706ddd4ac8ecef220a156093fe3f091452c55b127c7dfb43610"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_038.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 135608,
+      "sha256": "0022cb9acc75b233aa4818f0c0ba399c9510cd1bd6576c4c90971131d8bbc3b7"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_039.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 137046,
+      "sha256": "a2bc899db11836363b05991a2b7d039548f4e60b3804a7580f9ab1401e21e9d6"
+    },
+    {
+      "path": "examples/ansys/results/Thinring_pypolifemo/zero_speed_modes/mode_040.png",
+      "fixture_set": "ansys-and-pypolifemo-result-artifacts",
+      "bytes": 131618,
+      "sha256": "5892a43d556de1429052514d6ae647fdeecd9a70fe3944038d74a6a7cbcd3f7a"
+    },
+    {
+      "path": "examples/ansys/Ring.cdb",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 94561,
+      "sha256": "6a87ce5ec63c7c2593b2f6c0027a6a60ec4b67eed0bc4aeb98f918e3fd6a998d"
+    },
+    {
+      "path": "examples/ansys/Ring2.cdb",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 94486,
+      "sha256": "20bbe1d7b254ef233afef70b3213dd3b04de41988e1fcaf3dd022baebb5fa25d"
+    },
+    {
+      "path": "examples/ansys/Thinring.cdb",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 281209,
+      "sha256": "c33113983ad9026320b600dc906bc9585953380fc0a17121c8e7ebd7f563d9d6"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.DSP",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 2318,
+      "sha256": "b90feb81da65f435ccf3a5a6fb7e6f45868d19298284895da3d529edae8b4466"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.emat",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 13565952,
+      "sha256": "092c97be4dbce941b46a612eeee971f78908581327e444c7b8781e0578347fed"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.esav",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 6946816,
+      "sha256": "72bf01eb15a28fd0ff9f9ece72a8ce9669bf2db4d9351973a65c7057fc6595ee"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.full",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 6225920,
+      "sha256": "77b0099e00ee46ed87f3278b9e35256ec3e02adae7c9b47cbb1c373bff015902"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.ldhi",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 216786,
+      "sha256": "db67d5ed38548e313cb87618fc04fe5b920914837d238d04eeac2fb7504a5112"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.mlv",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 262144,
+      "sha256": "418a4f49b6ced9522a0fe2a3e0f7556aca9034c0d1b264d3bf0f49afc5ee0451"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.mntr",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1385,
+      "sha256": "1eab1f56f9e478d90239e42545826ef60582e7e39e632787803c10b83837b02c"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.mode",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1835008,
+      "sha256": "4ca93b38d1c5dff7c18366174fbb196735113a16a662deb05477b751d253ab65"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.rdb",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 2949120,
+      "sha256": "18d04fb20923a456edeeebf0d29d7f08ff02c6ddd40b0afbfb89d1ea306d29bf"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.rst",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 10485760,
+      "sha256": "cf6d083412064ee512ea26227792fadd98f9e28f8eedc5f40cf345ee9a42757c"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell.rstp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 2206400512,
+      "sha256": "490c55f4fb583d43f3cb4d9c43f2f89e89214dcbc1bd9a041423d07e03ef2bb0"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell0.emat",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 3473408,
+      "sha256": "016459ea4d247dd432b76117347732483253b3a9d329a3733060513bb94dd292"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell0.esav",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 2031616,
+      "sha256": "a1c7c3c1fd849693b62bd4fc361ab73be95fff4a1d0c94aa4dd71ec9ad8b8a29"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell0.full",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 5177344,
+      "sha256": "ba4d599fd2f0643ace9e089489aec376becd430c3740bfe68b92346c4f6ea070"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell0.mlv",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 65536,
+      "sha256": "baaef84eaeb2b598c3fb1a488f1adf53a60671426cddf83dd69ea9eef0f7ff7d"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell0.mode",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1507328,
+      "sha256": "f858bb1cbd4d7b00d9c70b3da983ba93ca4ffabd8430a83841b6a60a9d820e5f"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell0.rst",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 3473408,
+      "sha256": "74bf9aa2ab80d2bbf150d7f13ded6e0209dfa0fb37acb6c8d88773525eb15906"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell0.rstp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 647036928,
+      "sha256": "bbb0180ae67ed9cb5411db83995a6c18966b14bc2ffcd14afca9622c6283fbac"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell0.stat",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 154,
+      "sha256": "98912fbdf2356795f5e9d00d2c5dbdf3faa64de6b049e4a7a66dcef6fb9fafbb"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell1.emat",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 3473408,
+      "sha256": "a87757b874488b689f739012eea8341a071bb757b4f42f1b4a53bb0fa33a5679"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell1.esav",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 2031616,
+      "sha256": "b5a5b844cc5c6d92bdd392985179868c0a81a619eddbc815f35f7f3c063719d7"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell1.full",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1835008,
+      "sha256": "590f01f772a4ebfdcfa997e55d61c7a3d270bbde22755eac89c0468c980a37ff"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell1.mlv",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 65536,
+      "sha256": "01a0d767482a3f51f7a2c28560c132cf016b287bcc09eec06977ab3f7d6e88d5"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell1.mode",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1441792,
+      "sha256": "d910196962e8a7616021f51aa7b279fe24f1ba051ba99073dd20e9bb5715a7d1"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell1.rst",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 3407872,
+      "sha256": "f04999a25d52991a84c88a2a985bf5ad0e8fef5faa05847f887b58cd3ca3d4a2"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell1.rstp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 646709248,
+      "sha256": "f878f13079aa305a918de1df8099dab57feb2371ba374fac83adca78de127254"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell2.emat",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 3473408,
+      "sha256": "c480f57afbf0c19861bedcdd79ba47853b61f07aeb58bb7f65e7d66fae64b490"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell2.esav",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 2031616,
+      "sha256": "aea4ee08d65e8046c11abb64824b274f2ee504670462b8898e94c1d4f3d2fce9"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell2.full",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1114112,
+      "sha256": "bb5d34308bdf63c73811a287711301213ea9433c0b1299edbdad4006f9454e5f"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell2.mlv",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 65536,
+      "sha256": "4a40b29431d61bdfab21f7317fad1ba25ea37d22d9ed79bd03fb793f3aa61230"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell2.mode",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1441792,
+      "sha256": "6a6c2c9673306b712a692e8f80833cfe1a867fe98eaf9d0c9e707398bc913dc4"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell2.rst",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 3407872,
+      "sha256": "ade0437e3025b18723ac185fe77930ebc00cee4965a882cc598b357ab54b3b30"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell2.rstp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 646905856,
+      "sha256": "ed98deb9c75c832de9cbc74dadf4619200ffedb670e79a0842245c4a4abde09c"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell3.emat",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 3473408,
+      "sha256": "97385e3e4e1bc735aca10ecd85a168b5086e8ffbfc7113ab133a18609803c971"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell3.esav",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 2031616,
+      "sha256": "88bc851241bffa1a434b41bf12f8774fc8581ee9ef3ed06d81cf04d2dfdb8c97"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell3.full",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1114112,
+      "sha256": "4d9dbf810c5b40f35df3c39db002b241609de15c3e3f417a937a47343587935c"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell3.mlv",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 65536,
+      "sha256": "6a8834795a408ed1298b054394df80d2dbffc525873a2585db1d3f28fa7695fa"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell3.mode",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1441792,
+      "sha256": "732756c5b81405f32001875e44cf96c30c519fbf5f1cb8f5156956d66278af83"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell3.rst",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 3407872,
+      "sha256": "08b1e9e2337b0e0ecd0e4823b7688fc0121cba70b46742276abe24be880d2dd4"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell3.rstp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 646840320,
+      "sha256": "547dd27d123ca8a152b9e5dfb6b5819b7064783c52421c1d9e72c8da24ee7c8c"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell_CSV.inp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 2615,
+      "sha256": "2f382016105e58de62f9d2b3c53bb3ac46825333cabeef290299c55b94b22185"
+    },
+    {
+      "path": "examples/ansys/Thinring_NL_Campbell_Post.inp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 1123,
+      "sha256": "df3aae1512c45676497b3de12fd0e8c63f3c5b1aa8dab2298afd7f8f81918169"
+    },
+    {
+      "path": "examples/ansys/Thinring_Plot_Complex_Mode.inp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 738,
+      "sha256": "560cb34298e8d92df2d87a05fccf3db54dabc5ee388e490889e7107825ca04a0"
+    },
+    {
+      "path": "examples/ansys/Thinring_Prestress_Coriolis_1000rpm.inp",
+      "fixture_set": "ansys-and-hypermesh-input-output",
+      "bytes": 3835,
+      "sha256": "4906e57046df6b94f3b822f0c503c0e204db8aeabd6dd10d7a7cc761ce8fa88c"
+    },
+    {
+      "path": "examples/gmsh/hexa8_brick.geo",
+      "fixture_set": "gmsh-source-meshes",
+      "bytes": 300,
+      "sha256": "2a179798be97cab433840483ea4a081c6bd0a9824ccf1dbac8b612c33443fe44"
+    },
+    {
+      "path": "examples/gmsh/penta6_block.geo",
+      "fixture_set": "gmsh-source-meshes",
+      "bytes": 388,
+      "sha256": "beea1219b58f7e185d7605c8bf1960e095160c8a7ec2ef2ac93b44559da01361"
+    },
+    {
+      "path": "examples/nastran/Nelson_rbe2.bdf",
+      "fixture_set": "nastran-nelson-decks",
+      "bytes": 3683133,
+      "sha256": "8007fb508e7d8d5bc056e8821836ec92b1702b984db65b17471183611eb660be"
+    },
+    {
+      "path": "examples/nastran/Nelson_rbe2_altair.bdf",
+      "fixture_set": "nastran-nelson-decks",
+      "bytes": 3680863,
+      "sha256": "a33e2d96810dfe14c7efd4452acdb40c4c10224aab8b19d1100820e6930cc16c"
+    },
+    {
+      "path": "examples/nastran/Nelson_rbe2_outer.bdf",
+      "fixture_set": "nastran-nelson-decks",
+      "bytes": 3680995,
+      "sha256": "b018186e48fa4cbbecd239d61feaef1647fac56fff5c0c94f1f6238ca373e277"
+    },
+    {
+      "path": "examples/nastran/Nelson_rbe3.bdf",
+      "fixture_set": "nastran-nelson-decks",
+      "bytes": 3680791,
+      "sha256": "2e61160abcb0664414f325e510df60a4d836e0c81c556889b406c7343d4453b7"
+    },
+    {
+      "path": "tests/data/ansys_connections.inp",
+      "fixture_set": "parser-and-connection-test-fixtures",
+      "bytes": 264,
+      "sha256": "42dc328ae54e788637447b4d15c831e1fb8a160d9ddb5ab6ea53e8e121a8a5ff"
+    },
+    {
+      "path": "tests/data/connections.bdf",
+      "fixture_set": "parser-and-connection-test-fixtures",
+      "bytes": 337,
+      "sha256": "0591137d7134a5efceb8ca71cb97582d2fe4c32b3b50f5cffac26902cc1c023f"
+    }
+  ]
+}

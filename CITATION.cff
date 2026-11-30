@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use pypoliFEMo, please cite this software."
+title: "pypoliFEMo"
+version: 0.1.0
+date-released: 2026-10-27
+license: MIT
+authors:
+  - family-names: Bruzzone
+    given-names: Fabio
+repository-code: "https://bitbucket.org/FBruzz/pyfemo"

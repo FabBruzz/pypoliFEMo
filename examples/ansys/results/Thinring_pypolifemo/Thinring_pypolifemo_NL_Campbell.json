@@ -1,0 +1,15 @@
+{
+  "name": "Thinring_pypolifemo_NL_Campbell",
+  "type": "DeformedCampbellResult",
+  "arrays": [
+    "speeds",
+    "eigenvalues",
+    "frequencies",
+    "mac",
+    "generalized_mass",
+    "damping_ratio",
+    "growth_rate",
+    "whirl",
+    "static_displacements"
+  ]
+}

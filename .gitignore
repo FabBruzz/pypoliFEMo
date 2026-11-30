@@ -1,0 +1,35 @@
+# Python tooling
+__pycache__/
+*.py[cod]
+.coverage*
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+coverage.xml
+
+# Build and installation output
+build/
+dist/
+*.egg-info/
+artifacts/
+
+# Local numerical and visualization output
+.matplotlib-cache/
+.pytest-*/
+.test-tmp-*/
+examples/analysis/results/
+
+# fem formats
+.emat
+.dsp
+.esav
+.full
+.ldhi
+.mlv
+.mntr
+.mode
+.r00*
+.rdb
+.rst*
+.stat

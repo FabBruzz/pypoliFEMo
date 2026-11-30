@@ -1,0 +1,68 @@
+[build-system]
+requires = ["flit_core>=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "pypolifemo"
+dynamic = ["version"]
+description = "Sparse structural matrix assembler for 3D solid FEM meshes"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Fabio Bruzzone", email = "fabio.bruzz@gmail.com"}]
+license = {file = "LICENSE"}
+keywords = ["finite-element-method", "fem", "structural-dynamics", "rotordynamics", "sparse-matrices"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.urls]
+Homepage = "https://bitbucket.org/FBruzz/pyfemo"
+Repository = "https://bitbucket.org/FBruzz/pyfemo"
+Issues = "https://bitbucket.org/FBruzz/pyfemo/issues/"
+
+[project.optional-dependencies]
+io = ["gmsh>=4.11"]
+viz = ["pyvista[jupyter]>=0.43", "matplotlib>=3.7"]
+dev = ["build>=1.2", "coverage[toml]>=7", "pytest>=7", "ruff", "mypy"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "N", "UP"]
+ignore = ["N803", "N806"]
+
+[tool.pytest.ini_options]
+addopts = "-p no:cacheprovider"
+testpaths = ["tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["pypolifemo"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+
+[tool.flit.sdist]
+exclude = [
+    ".coverage*",
+    ".matplotlib-cache/**",
+    ".pytest-*/**",
+    ".pytest_cache/**",
+    ".ruff_cache/**",
+    ".test-tmp-*/**",
+    "artifacts/**",
+    "examples/analysis/results/**",
+]

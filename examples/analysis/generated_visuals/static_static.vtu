@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<VTKFile type="UnstructuredGrid" version="0.1" byte_order="LittleEndian" header_type="UInt32" compressor="vtkZLibDataCompressor">
+  <UnstructuredGrid>
+    <Piece NumberOfPoints="8" NumberOfCells="1">
+      <PointData Scalars="displacement">
+        <DataArray type="Float64" Name="displacement" NumberOfComponents="3" format="binary" RangeMin="0" RangeMax="6.548090214082562e-08">
+          AQAAAACAAADAAAAAbAAAAA==eF5jYKAtaP4T4XDcynvfm4npZtOmR+6zrLKt47D133fnQ1I803Rpu67DQT21yQF211ZrXHnP4WYneNtQW7iuYN+qHRPyHk1yt3uw4sv+BtdQu8scjhOClibua4Wo3/djy37tC0oe+wCokC6n
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              0
+            </Value>
+            <Value index="1">
+              6.5480902141e-08
+            </Value>
+          </InformationKey>
+        </DataArray>
+        <DataArray type="Float64" Name="displacement_magnitude" format="binary" RangeMin="0" RangeMax="6.548090214082562e-08">
+          AQAAAACAAABAAAAALQAAAA==eF5jYMAPWP4/+3y1LMHO6HrSxaWXgu0emVWbXZhcaDdtiQn/2rgUOwAipRAP
+        </DataArray>
+        <DataArray type="Float64" Name="strain" NumberOfComponents="6" format="binary" RangeMin="1.8461460881474627e-08" RangeMax="6.548090214082562e-08">
+          AQAAAACAAACAAQAAWwEAAA==eF6b/2Fu2lF1rd0iwSH8TvcErB2qbOs4bP33Jf58tIyhQ8b63cR0s2nTI/eV/4lwOG7lve9TteJ6JRmp3QxgoLT7xWqNK+853OzA3ANSu/sPB/XUJgfYGbxLimeaLm1XIhyweXWZ1W5zoZn2Ric1rW+u+LK/wTXU7sN6VSPpMDvraTsm5D2a5G4ndNtQW7iuYN/JjeI3Nea6Wvfk8a6O2fVj158t+7UvKHnsS1j7zL16leHuOoj5+/ZyOE4IWpq4b3mUa8/ytX52R+ZohhhmONmpQt3PdijF6ZJviJ31eg3eKq6wfV2avEKG3F52s6Dq94PVG+3bBHX/RVdmgZXbIvflihkntS2JsrN20vTPiYmxmwJWH7fvOVT9S6j799pOZE8/lLwvCmK+XXZJ5euNAQn7lkHVX4C65x/U/e8NxXi3/rO0u39Q/dihNZ77OJ7fWHXEWn4fABOIp04=
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              1.8461460881e-08
+            </Value>
+            <Value index="1">
+              6.5480902141e-08
+            </Value>
+          </InformationKey>
+        </DataArray>
+        <DataArray type="Float64" Name="stress" NumberOfComponents="6" format="binary" RangeMin="3611.2520095948153" RangeMax="10434.529118558883">
+          AQAAAACAAACAAQAAawEAAA==eF6bXO5VVd45+0AvlM4pWB1jILDhwKGrxZXxiSl7I5N/eCaLzDtwsCtvTRfDhAMu3a3a3TmTHaygtOJZaQ7flcscGEBAoNDWWcPdTMN5ssODPcd895klOJgeueXkcmCRgz2UXtgfstj/wVaHh8Fnv7pcTbe1E70bIbq128H4eaNuetLmA2fXa79Y7zb1wGMo/fa70ZPySysOfBB1mHnyisteLYj5B85l33mSvXfJgY9zUh7IPF3p0FH6rvbrukUOv668UL76e8qBRLuvSXZ3pzvo3Xtse+/5zAN9zhYtznP6HK7PnXQvdtYmhzSIfx38IP51+PKi4f8Li3kHdlXvOV4dMN/B8JCizKFVCxwMjnI4sprsOCCcPFv+8cGFB+y0xe9o+c10uJbQei7BcvmBMIj5DtcF+B4K6C4+ILlxm4BgxoED3hD/HlgH8e8BhelrRaf31jlkuaWGuOn2HXjxPGvds6ikAwBLaMGZ
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              3611.2520096
+            </Value>
+            <Value index="1">
+              10434.529119
+            </Value>
+          </InformationKey>
+        </DataArray>
+        <DataArray type="Float64" Name="von_mises" format="binary" RangeMin="2712.4043272819936" RangeMax="9931.963388938406">
+          AQAAAACAAABAAAAASwAAAA==eF4BQAC//5Cv55wrYLFAFkr8A88wpUDoMP2GninCQDu796b7CLVAp7YZkJ2Ot0Dl3EwySAe6QOQnVFD7ZcNAo/sHmnWdtUAkZSB5
+        </DataArray>
+        <DataArray type="Float64" Name="principal_stress" NumberOfComponents="3" format="binary" RangeMin="3818.0800585533666" RangeMax="10491.540963537924">
+          AQAAAACAAADAAAAAywAAAA==eF4BwAA//8TcYJ45JrXAkHdKeneJm8DlGNPNScV8wPfpwZQzJoJAQ4uFK4tsk0BGGK64BdarQABd5cR6IpTAQsTaQkTAokB+pP06iCTCQGl2H9n61bTA1a8r6K9GlcADdNhnl9iIQN07zBVbdKLALU2JNOm3oUBWy9DWTGmxQHfYqHGZLYjAVlZEZdfGskC4cMHix8u5QH7ldJOdTb/A+z6+M0HlocAisgYnpP2qQHGeEiu5fMDAFsuZYBTttsAYmOBeGlSgwDbcZaw=
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              3818.0800586
+            </Value>
+            <Value index="1">
+              10491.540964
+            </Value>
+          </InformationKey>
+        </DataArray>
+        <DataArray type="Float64" Name="strain_energy_density" format="binary" RangeMin="2.4393753510009513e-05" RangeMax="0.00021844441725482215">
+          AQAAAACAAABAAAAASwAAAA==eF4BQAC//6IB/N39HA8/udgR+iWU+T7sCqf5y+MrP/sdgyZclRI/suTpfMtBFT/7CxaPabcgP26/lkHHoSw/00ycmER5Iz8nMx7v
+        </DataArray>
+      </PointData>
+      <CellData>
+      </CellData>
+      <Points>
+        <DataArray type="Float64" Name="Points" NumberOfComponents="3" format="binary" RangeMin="0" RangeMax="1.701336519376428">
+          AQAAAACAAADAAAAAeQAAAA==eF5jYMAHPtjjFyckz8BgcDdS99b3mfuXxv6qEclYsd/87uSq1YLv7e/M3/9cnfeDPZvNWT9np/n2aYfiy/lCPtjzzOJgSBR8Y//x6RPHt5Ef7KsbXzz2XPTBvs9V6iPvlQ37FaZ1Pn3L+t6exbIj9bb7e3sAuv41Og==
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              0
+            </Value>
+            <Value index="1">
+              1.7013365194
+            </Value>
+          </InformationKey>
+        </DataArray>
+      </Points>
+      <Cells>
+        <DataArray type="Int64" Name="connectivity" format="binary" RangeMin="0" RangeMax="7">
+          AQAAAACAAABAAAAAHgAAAA==eF5jYIAARijNBKWZoTQLlGaF0mxQmh1KAwAC4AAd
+        </DataArray>
+        <DataArray type="Int64" Name="offsets" format="binary" RangeMin="8" RangeMax="8">
+          AQAAAACAAAAIAAAACwAAAA==eF7jYIAAAABIAAk=
+        </DataArray>
+        <DataArray type="UInt8" Name="types" format="binary" RangeMin="12" RangeMax="12">
+          AQAAAACAAAABAAAACQAAAA==eF7jAQAADQAN
+        </DataArray>
+      </Cells>
+    </Piece>
+  </UnstructuredGrid>
+</VTKFile>

@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<VTKFile type="Collection" version="0.1" byte_order="LittleEndian">
+  <Collection>
+    <DataSet timestep="0" group="" part="0" file="campbell_campbell_mode_001_001.vtu"/>
+    <DataSet timestep="100" group="" part="0" file="campbell_campbell_mode_001_002.vtu"/>
+    <DataSet timestep="200" group="" part="0" file="campbell_campbell_mode_001_003.vtu"/>
+    <DataSet timestep="300" group="" part="0" file="campbell_campbell_mode_001_004.vtu"/>
+    <DataSet timestep="400" group="" part="0" file="campbell_campbell_mode_001_005.vtu"/>
+    <DataSet timestep="500" group="" part="0" file="campbell_campbell_mode_001_006.vtu"/>
+  </Collection>
+</VTKFile>

@@ -1,0 +1,123 @@
+! Nonlinear deformed-geometry Campbell sweep.
+! Frequencies are read from the modal solution with *GET,MODE,,DFRQ.
+/CLEAR,NOSTART
+/FILNAME,Thinring_NL_Campbell
+/CWD,C:\Users\CRBF\Desktop\pyfemo\pythonport\examples\ansys\
+/INPUT,Thinring,cdb
+
+/PREP7
+! Anello-style weak foundation for static-state stability.
+ESEL,S,TYPE,,2,4
+EDELE,ALL
+ALLSEL,ALL
+CEDELE,ALL
+! CDB legacy support removed: six COMBIN14 elements (types 2--4) and RBE3 CEs.
+CMSEL,S,HM_3d,ELEM
+NSLE,S
+CM,ring_nodes,NODE
+CMSEL,S,HM_3d,ELEM
+CM,ring_solid,ELEM
+ALLSEL,ALL
+
+weak_k = 1.0E-6
+ET,20,COMBIN14
+KEYOPT,20,1,0
+KEYOPT,20,2,1
+R,20,weak_k
+ET,21,COMBIN14
+KEYOPT,21,1,0
+KEYOPT,21,2,2
+R,21,weak_k
+ET,22,COMBIN14
+KEYOPT,22,1,0
+KEYOPT,22,2,3
+R,22,weak_k
+
+CMSEL,S,ring_nodes,NODE
+*GET,nring,NODE,0,COUNT
+*GET,nid,NODE,0,NUM,MIN
+*DO,ii,1,nring
+    *GET,xv,NODE,nid,LOC,X
+    *GET,yv,NODE,nid,LOC,Y
+    *GET,zv,NODE,nid,LOC,Z
+    gnd = nid + 10000
+    N,gnd,xv,yv,zv
+    TYPE,20
+    REAL,20
+    E,nid,gnd
+    TYPE,21
+    REAL,21
+    E,nid,gnd
+    TYPE,22
+    REAL,22
+    E,nid,gnd
+    *GET,nid,NODE,nid,NXTH
+*ENDDO
+NSEL,S,NODE,,10001,11440
+D,ALL,ALL,0
+ALLSEL,ALL
+FINISH
+
+rpm_max  = 32700.0
+rpm_step = 1090.0
+rpm2rads = 2*ACOS(-1)/60
+nspin    = rpm_max/rpm_step + 1
+nmode    = 20
+*DIM,spins,,nspin
+*DO,ispin,1,nspin
+    spins(ispin) = (ispin-1)*rpm_step*rpm2rads
+*ENDDO
+spins(1) = 0.1
+
+*CFOPEN,Thinring_NL_Campbell_frequencies,csv
+*VWRITE
+('spin_rpm,spin_rad_s,mode,damped_freq_hz,stability_hz,freq_abs_hz')
+*CFCLOS
+
+*DO,ispin,1,nspin
+    spin = spins(ispin)
+	!spin = spins(5)
+    /SOLU
+    ANTYPE,STATIC
+    NLGEOM,ON
+    PSTRES,ON
+    RESCONTROL,LINEAR,ALL,1
+    NSUBST,10,100,1
+    TIME,1.0
+    KBC,1
+    LUMPM,0
+    OUTRES,ALL,ALL
+    CMOMEGA,ring_solid,spin,,,0,0,0,0,0,1
+    CORIOLIS,ON,,,OFF
+    CAMPBELL,RSTP
+    EQSLV,SPARSE
+    SOLVE
+    FINISH
+
+    /SOLU
+    ANTYPE,STATIC,RESTART,,,PERTURB
+    PERTURB,MODAL,,,INERKEEP
+    CORIOLIS,ON,,,OFF
+    SOLVE,ELFORM
+	NLGEOM,ON
+    PSTRES,ON
+	CMOMEGA,ring_solid,spin,,,0,0,0,0,0,1
+    MODOPT,QRDAMP,nmode,,,ON
+    MXPAND,nmode,,,YES
+    SOLVE
+
+    ! DFRQ = imaginary part; STAB = real part of complex frequency.
+    ! Read here: MODE results always refer to this just-solved modal step.
+    rpm = spin/rpm2rads
+    *CFOPEN,Thinring_NL_Campbell_frequencies,csv,,APPEND
+    *DO,imode,1,nmode
+        *GET,freq_damped,MODE,imode,DFRQ
+        *GET,stability,MODE,imode,STAB
+        freq_abs = SQRT(freq_damped**2 + stability**2)
+        *VWRITE,rpm,spin,imode,freq_damped,stability,freq_abs
+        (F12.3,',',ES22.14,',',F6.0,',',ES22.14,',',ES22.14,',',ES22.14)
+    *ENDDO
+    *CFCLOS
+    FINISH
+*ENDDO
+FINISH

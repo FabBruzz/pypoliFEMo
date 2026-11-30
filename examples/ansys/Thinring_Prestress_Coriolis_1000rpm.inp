@@ -1,0 +1,152 @@
+! Thin ring: 1000 RPM prestressed rotating-frame modal analysis.
+! Input:  Thinring.cdb (SOLID185, mm-N-s units)
+! Output: Thinring_NL_Campbell.rstp
+!         Thinring_NL_Campbell_frequencies.csv
+!
+! Run from this folder, for example:
+!   ansysXXX -b -i Thinring_Prestress_Coriolis_1000rpm.inp -o Thinring_Prestress_Coriolis_1000rpm.out
+!
+! The deck replaces the CDB RBE3 supports with Anello-style direct weak
+! COMBIN14 springs at all ring nodes (K = 1.0E-6 N/mm per translational DOF).
+! Step 1 generates centrifugal stress at 1000 RPM.  Step 2 retains that
+! stress stiffness and solves the rotating-frame Coriolis eigenproblem.
+
+/CLEAR,NOSTART
+/FILNAME,Thinring_NL_Campbell
+/CWD,C:\Users\CRBF\Desktop\pyfemo\pythonport\examples\ansys\
+/INPUT,Thinring,cdb
+EPLOT   
+/VIEW,1,1,1,1   
+/ANG,1  
+/REP,FAST 
+
+/PREP7
+! Use Anello-style support, not the CDB RBE3 supports.  Its RBE3 reference
+! nodes have inactive DOFs, so discard their CEs and COMBIN14 elements.
+! Every solid node receives three coincident, grounded 1-D springs.  This
+! removes all rigid modes without transmitting moments through an RBE3.
+ESEL,S,TYPE,,2,4
+EDELE,ALL
+ALLSEL,ALL
+CEDELE,ALL
+
+CMSEL,S,HM_3d,ELEM
+NSLE,S
+CM,ring_nodes,NODE
+CMSEL,S,HM_3d,ELEM
+CM,ring_solid,ELEM
+ALLSEL,ALL
+
+weak_k = 1.0E-6
+ET,20,COMBIN14
+KEYOPT,20,1,0
+KEYOPT,20,2,1
+R,20,weak_k
+ET,21,COMBIN14
+KEYOPT,21,1,0
+KEYOPT,21,2,2
+R,21,weak_k
+ET,22,COMBIN14
+KEYOPT,22,1,0
+KEYOPT,22,2,3
+R,22,weak_k
+
+CMSEL,S,ring_nodes,NODE
+*GET,nring,NODE,0,COUNT
+*GET,nid,NODE,0,NUM,MIN
+*DO,ii,1,nring
+    *GET,xv,NODE,nid,LOC,X
+    *GET,yv,NODE,nid,LOC,Y
+    *GET,zv,NODE,nid,LOC,Z
+    gnd = nid + 10000
+    N,gnd,xv,yv,zv
+    TYPE,20
+    REAL,20
+    E,nid,gnd
+    TYPE,21
+    REAL,21
+    E,nid,gnd
+    TYPE,22
+    REAL,22
+    E,nid,gnd
+    *GET,nid,NODE,nid,NXTH
+*ENDDO
+! Apply ground constraints after their UX/UY/UZ spring DOFs are active.
+NSEL,S,NODE,,10001,11440
+D,ALL,ALL,0
+ALLSEL,ALL
+
+FINISH
+
+! Nonlinear, deformed-geometry Campbell sweep.  Each speed uses a nonlinear
+! centrifugal base state followed by a linear-perturbation QRDAMP solution.
+! Do not use UPCOORD here: the perturbation analysis already uses the
+! converged NLGEOM configuration, stresses, and tangent matrices directly.
+rpm_max   = 6000.0
+rpm_step  = 200.0
+rpm2rads  = 2*ACOS(-1)/60
+nspin     = rpm_max/rpm_step + 1
+nmode     = 20
+*DIM,spins,,nspin
+*DO,ispin,1,nspin
+    spins(ispin) = (ispin-1)*rpm_step*rpm2rads
+*ENDDO
+! A strictly nonzero first speed avoids Campbell branch-sorting ambiguity.
+spins(1) = 0.1
+
+*DO,ispin,1,nspin
+    spin = spins(ispin)
+    ! Nonlinear static base state.  CAMPBELL,RSTP preserves every speed.
+    /SOLU
+    ANTYPE,STATIC
+    NLGEOM,ON
+    PSTRES,ON
+    RESCONTROL,LINEAR,ALL,1
+    NSUBST,10,100,1
+    TIME,1.0
+    KBC,1
+    LUMPM,0
+    OUTRES,ALL,ALL
+    CMOMEGA,ring_solid,spin,,,0,0,0,0,0,1
+    CORIOLIS,ON,,,OFF
+    CAMPBELL,RSTP
+    EQSLV,SPARSE
+    SOLVE
+    FINISH
+
+    ! Deformed-state, rotating-frame modal perturbation.
+    /SOLU
+    ANTYPE,STATIC,RESTART,,,PERTURB
+    PERTURB,MODAL,,,INERKEEP
+    CORIOLIS,ON,,,OFF
+    SOLVE,ELFORM
+    MODOPT,QRDAMP,nmode,,,ON
+    MXPAND,nmode,,,YES
+    SOLVE
+    FINISH
+*ENDDO
+
+/POST1
+! Keep this postprocessing in this same ANSYS session.  PRCAMP needs the
+! live CMOMEGA/CORIOLIS history, which a CDB plus a standalone RSTP lacks.
+FILE,Thinring_NL_Campbell,rstp
+/OUTPUT,Thinring_NL_Campbell_prcamp,txt
+PRCAMP,ON,1,RPM,,ring_solid,,YES
+/OUTPUT
+*GET,ncamp_modes,CAMP,0,NBMO
+*GET,ncamp_steps,CAMP,0,NBST
+
+*CFOPEN,Thinring_NL_Campbell_frequencies,csv
+*VWRITE
+('spin_rpm,spin_rad_s,mode,freq_hz')
+*DO,ispin,1,ncamp_steps
+    spin = spins(ispin)
+    rpm = spin/rpm2rads
+    *DO,imode,1,ncamp_modes
+        *GET,freq_hz,CAMP,imode,FREQ,ispin
+        *VWRITE,rpm,spin,imode,freq_hz
+        (F12.3,',',ES22.14,',',F6.0,',',ES22.14)
+    *ENDDO
+*ENDDO
+*CFCLOS
+FINISH

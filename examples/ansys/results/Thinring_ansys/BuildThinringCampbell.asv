@@ -1,0 +1,36 @@
+sourceFile = fullfile('C:\Users\CRBF\Desktop\pyfemo\pythonport\examples\ansys\results\Thinring_ansys', 'Thinring_NL_Campbell_frequencies.csv');
+outputDir = fileparts(sourceFile);
+
+raw = readtable(sourceFile);
+speeds = unique(raw.spin_rpm, 'stable');
+modes = unique(raw.mode, 'stable');
+frequency = nan(numel(modes), numel(speeds));
+
+for iSpeed = 1:numel(speeds)
+    for iMode = 1:numel(modes)
+        match = raw.spin_rpm == speeds(iSpeed) & raw.mode == modes(iMode);
+        frequency(iMode, iSpeed) = raw.freq_abs_hz(find(match, 1, 'first'));
+    end
+end
+
+speedNames = matlab.lang.makeValidName(compose('rpm_%g', speeds));
+wideTable = array2table([modes, frequency], 'VariableNames', [{'mode'}, cellstr(speedNames')]);
+writetable(wideTable, fullfile(outputDir, 'Thinring_Campbell_frequencies_by_speed.csv'));
+
+n = 2;
+omestar=speeds/60/frequency(9,1);
+ome = speeds/60;
+omeringup = (2+n*omestar)/(1+n^2)+ sqrt(1 + ome^2*(n^*(1-n^2)^2)/((1+n^2)^2));
+omeringdw = (2+n*omestar)/(1+n^2)- sqrt(1 + ome^2*(n^*(1-n^2)^2)/((1+n^2)^2));
+
+figure('Visible', 'off', 'Position', [100, 100, 1200, 720], 'Color', 'w');
+plot(speeds, frequency', 'LineWidth', 1.0);
+grid on;
+box on;
+hold on;
+xlabel('Spin speed (rpm)');
+ylabel('Frequency magnitude (Hz)');
+title('Thin ring Campbell diagram');
+xlim([min(speeds), max(speeds)]);
+exportgraphics(gcf, fullfile(outputDir, 'Thinring_Campbell.png'), 'Resolution', 200);
+close(gcf);

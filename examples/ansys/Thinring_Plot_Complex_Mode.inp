@@ -1,0 +1,32 @@
+! Plot one complex QRDAMP mode from Thinring_NL_Campbell.rstp.
+! First run SET,LIST. Set modal_lstep to target modal load step, mode_num to mode.
+
+/POST1
+FILE,Thinring_NL_Campbell,rstp
+SET,LIST
+
+! Edit after reading SET,LIST output.
+modal_lstep = 1
+mode_num    = 1
+
+! Physical mode shape at phase 0 deg: real part.
+HRCPLX,modal_lstep,mode_num,0
+/DSCALE,1,AUTO
+PLDISP,2
+
+! Physical mode shape at 90 deg.
+HRCPLX,modal_lstep,mode_num,90
+/DSCALE,1,AUTO
+PLDISP,2
+
+! Complex displacement amplitudes. Contours only; do not use PLDISP here.
+SET,modal_lstep,mode_num,,AMPL
+PLNSOL,U,X
+PLNSOL,U,Y
+PLNSOL,U,Z
+
+! Actual complex motion over one cycle; ignore exponential decay/growth.
+SET,modal_lstep,mode_num,,REAL
+PLDISP,2
+ANHARM,24,0.10,2,-1
+FINISH

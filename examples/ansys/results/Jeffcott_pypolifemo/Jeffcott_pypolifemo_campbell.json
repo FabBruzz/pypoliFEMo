@@ -1,0 +1,17 @@
+{
+  "name": "Jeffcott_pypolifemo_campbell",
+  "type": "CampbellResult",
+  "arrays": [
+    "speeds",
+    "eigenvalues",
+    "frequencies",
+    "mac",
+    "generalized_mass",
+    "damping_ratio",
+    "growth_rate",
+    "whirl",
+    "synchronous_orders",
+    "synchronous_frequencies",
+    "critical_speeds"
+  ]
+}

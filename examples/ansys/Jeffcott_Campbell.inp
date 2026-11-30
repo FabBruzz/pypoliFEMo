@@ -1,0 +1,89 @@
+! Jeffcott rotor: stationary-frame, gyroscopic Campbell sweep
+! Input:  Jeffcott.cdb (SOLID185, mm-N-s units)
+! Output: Jeffcott_Campbell.rst
+!         Jeffcott_Campbell_frequencies.csv (frequency table)
+!         Jeffcott_Campbell_prcamp.txt       (ANSYS Campbell report)
+!
+! Run from this folder, for example:
+!   ansysXXX -b -i Jeffcott_Campbell.inp -o Jeffcott_Campbell.out
+!
+! This is a pure gyroscopic modal sweep: no static solve, PSTRES, or
+! centrifugal-stiffening load is used.  CORIOLIS is stationary-frame only.
+
+/CLEAR,NOSTART
+/FILNAME,Jeffcott_Campbell
+/CWD,C:\Users\CRBF\Desktop\pyfemo\pythonport\examples\ansys\
+/INPUT,Jeffcott,cdb
+
+
+
+/PREP7
+! Jeffcott.cdb defines named end-face node components but no D constraints.
+! Ideal simply supported bearings: radial restraint at both shaft ends;
+! axial restraint at one end only to remove axial rigid-body translation.
+CMSEL,S,constraint_1,NODE
+D,ALL,UX,0
+D,ALL,UY,0
+D,ALL,UZ,0
+CMSEL,S,constraint_2,NODE
+D,ALL,UX,0
+D,ALL,UY,0
+ALLSEL,ALL,ALL
+FINISH
+
+/SOLU
+ANTYPE,MODAL
+PSTRES,OFF
+! QRDAMP required for the unsymmetric gyroscopic eigenproblem.
+nmode = 20
+! Cpxmod=ON: retain complex modes required by Campbell sorting.
+MODOPT,QRDAMP,nmode,,,ON
+MXPAND,nmode,,,YES
+LUMPM,0
+! RefFrame=ON: stationary frame.  Do not enable rotating damping.
+CORIOLIS,ON,,,ON
+
+rpm_max  = 6000
+rpm_step = 200
+nspin    = rpm_max/rpm_step + 1
+rpm2rads = 2*ACOS(-1)/60
+KBC,1
+
+! CMOMEGA syntax: component, omega, [two blanks], axis point, axis direction.
+! rotor is the all-element component defined in Jeffcott.cdb.
+*DO,ispin,1,nspin
+    rpm  = (ispin-1)*rpm_step
+    spin = rpm*rpm2rads
+    CMOMEGA,rotor,spin,,,0,0,0,0,0,1
+    SOLVE
+*ENDDO
+FINISH
+
+/POST1
+FILE,Jeffcott_Campbell,rst
+
+! CAMP data are populated by PRCAMP.  In a multi-step Campbell analysis,
+! *GET,MODE always returns values from the first load step; use CAMP instead.
+! KeyAllFreq=ON is field 7; this retains all 20 extracted modes.
+/OUTPUT,Jeffcott_Campbell_prcamp,txt
+PRCAMP,ON,1,RPM,,rotor,,YES
+/OUTPUT
+*GET,ncamp_modes,CAMP,0,NBMO
+*GET,ncamp_steps,CAMP,0,NBST
+
+! CAMP,FREQ is the imaginary (physical) part of each complex eigenvalue [Hz].
+*CFOPEN,Jeffcott_Campbell_frequencies,csv
+*VWRITE
+('spin_rpm,spin_rad_s,mode,freq_hz')
+*DO,ispin,1,ncamp_steps
+    rpm = (ispin-1)*rpm_step
+    spin = rpm*rpm2rads
+    *DO,imode,1,ncamp_modes
+        *GET,freq_hz,CAMP,imode,FREQ,ispin
+        *VWRITE,rpm,spin,imode,freq_hz
+        (F12.3,',',ES22.14,',',F6.0,',',ES22.14)
+    *ENDDO
+*ENDDO
+*CFCLOS
+
+FINISH
